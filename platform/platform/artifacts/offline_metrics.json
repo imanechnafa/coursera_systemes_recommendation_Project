@@ -1,0 +1,505 @@
+{
+  "protocole_principal": [
+    {
+      "Modèle": "Popularity",
+      "Precision@10": 0.02208,
+      "Recall@10": 0.22084,
+      "nDCG@10": 0.10355,
+      "HitRate@10": 0.22084,
+      "MRR@10": 0.06879,
+      "Coverage@10": 0.05618,
+      "ILD@10": 0.64443,
+      "Novelty@10": 5.80644,
+      "Thèmes distincts@10": 6.84454,
+      "Gini exposition": 0.98191
+    },
+    {
+      "Modèle": "Item-Based CF",
+      "Precision@10": 0.02166,
+      "Recall@10": 0.21658,
+      "nDCG@10": 0.12388,
+      "HitRate@10": 0.21658,
+      "MRR@10": 0.09578,
+      "Coverage@10": 0.91332,
+      "ILD@10": 0.55903,
+      "Novelty@10": 7.11182,
+      "Thèmes distincts@10": 5.74077,
+      "Gini exposition": 0.86871
+    },
+    {
+      "Modèle": "SVD",
+      "Precision@10": 0.00947,
+      "Recall@10": 0.09466,
+      "nDCG@10": 0.05553,
+      "HitRate@10": 0.09466,
+      "MRR@10": 0.04361,
+      "Coverage@10": 0.32745,
+      "ILD@10": 0.64407,
+      "Novelty@10": 8.15293,
+      "Thèmes distincts@10": 5.78193,
+      "Gini exposition": 0.86995
+    },
+    {
+      "Modèle": "TF-IDF",
+      "Precision@10": 0.00802,
+      "Recall@10": 0.08022,
+      "nDCG@10": 0.04474,
+      "HitRate@10": 0.08022,
+      "MRR@10": 0.03397,
+      "Coverage@10": 0.97753,
+      "ILD@10": 0.48478,
+      "Novelty@10": 10.25755,
+      "Thèmes distincts@10": 5.17772,
+      "Gini exposition": 0.62416
+    },
+    {
+      "Modèle": "Two-Tower ID seul",
+      "Precision@10": 0.01774,
+      "Recall@10": 0.17738,
+      "nDCG@10": 0.10367,
+      "HitRate@10": 0.17738,
+      "MRR@10": 0.08117,
+      "Coverage@10": 0.9679,
+      "ILD@10": 0.63763,
+      "Novelty@10": 7.768,
+      "Thèmes distincts@10": 5.93118,
+      "Gini exposition": 0.71193
+    },
+    {
+      "Modèle": "Two-Tower features seules",
+      "Precision@10": 0.02595,
+      "Recall@10": 0.2595,
+      "nDCG@10": 0.14532,
+      "HitRate@10": 0.2595,
+      "MRR@10": 0.11075,
+      "Coverage@10": 0.626,
+      "ILD@10": 0.6031,
+      "Novelty@10": 6.74977,
+      "Thèmes distincts@10": 6.12536,
+      "Gini exposition": 0.90228
+    },
+    {
+      "Modèle": "Two-Tower hybride",
+      "Precision@10": 0.02438,
+      "Recall@10": 0.24378,
+      "nDCG@10": 0.13994,
+      "HitRate@10": 0.24378,
+      "MRR@10": 0.1083,
+      "Coverage@10": 0.51846,
+      "ILD@10": 0.58822,
+      "Novelty@10": 6.73111,
+      "Thèmes distincts@10": 6.20147,
+      "Gini exposition": 0.91276
+    },
+    {
+      "Modèle": "Two-Tower hybride + MMR",
+      "Precision@10": 0.02489,
+      "Recall@10": 0.2489,
+      "nDCG@10": 0.14137,
+      "HitRate@10": 0.2489,
+      "MRR@10": 0.10865,
+      "Coverage@10": 0.4992,
+      "ILD@10": 0.63199,
+      "Novelty@10": 6.61666,
+      "Thèmes distincts@10": 6.70994,
+      "Gini exposition": 0.92448
+    },
+    {
+      "Modèle": "Hybride pondéré (TT+CF)",
+      "Precision@10": 0.02326,
+      "Recall@10": 0.23258,
+      "nDCG@10": 0.13181,
+      "HitRate@10": 0.23258,
+      "MRR@10": 0.1013,
+      "Coverage@10": 0.82825,
+      "ILD@10": 0.5679,
+      "Novelty@10": 6.89569,
+      "Thèmes distincts@10": 5.92241,
+      "Gini exposition": 0.89067
+    },
+    {
+      "Modèle": "Hybride pondéré + MMR (système final)",
+      "Precision@10": 0.02345,
+      "Recall@10": 0.23446,
+      "nDCG@10": 0.13331,
+      "HitRate@10": 0.23446,
+      "MRR@10": 0.10259,
+      "Coverage@10": 0.84591,
+      "ILD@10": 0.63914,
+      "Novelty@10": 6.75917,
+      "Thèmes distincts@10": 6.66898,
+      "Gini exposition": 0.90129
+    }
+  ],
+  "protocole_leave_last": [
+    {
+      "Modèle": "Popularity",
+      "Precision@10": 0.01673,
+      "Recall@10": 0.16728,
+      "nDCG@10": 0.08359,
+      "HitRate@10": 0.16728,
+      "MRR@10": 0.05825,
+      "Coverage@10": 0.08347,
+      "ILD@10": 0.58823,
+      "Novelty@10": 5.65606,
+      "Thèmes distincts@10": 6.25717,
+      "Gini exposition": 0.98282
+    },
+    {
+      "Modèle": "Item-Based CF",
+      "Precision@10": 0.03508,
+      "Recall@10": 0.35081,
+      "nDCG@10": 0.2372,
+      "HitRate@10": 0.35081,
+      "MRR@10": 0.20211,
+      "Coverage@10": 0.95185,
+      "ILD@10": 0.57857,
+      "Novelty@10": 6.99661,
+      "Thèmes distincts@10": 5.93422,
+      "Gini exposition": 0.86254
+    },
+    {
+      "Modèle": "SVD",
+      "Precision@10": 0.01464,
+      "Recall@10": 0.14643,
+      "nDCG@10": 0.09524,
+      "HitRate@10": 0.14643,
+      "MRR@10": 0.07954,
+      "Coverage@10": 0.36116,
+      "ILD@10": 0.63684,
+      "Novelty@10": 8.21304,
+      "Thèmes distincts@10": 6.05401,
+      "Gini exposition": 0.85849
+    },
+    {
+      "Modèle": "TF-IDF",
+      "Precision@10": 0.01781,
+      "Recall@10": 0.17811,
+      "nDCG@10": 0.10182,
+      "HitRate@10": 0.17811,
+      "MRR@10": 0.07864,
+      "Coverage@10": 0.98395,
+      "ILD@10": 0.46049,
+      "Novelty@10": 10.17087,
+      "Thèmes distincts@10": 5.08323,
+      "Gini exposition": 0.6056
+    },
+    {
+      "Modèle": "Two-Tower hybride",
+      "Precision@10": 0.03309,
+      "Recall@10": 0.33087,
+      "nDCG@10": 0.21183,
+      "HitRate@10": 0.33087,
+      "MRR@10": 0.17499,
+      "Coverage@10": 0.46228,
+      "ILD@10": 0.56002,
+      "Novelty@10": 6.76477,
+      "Thèmes distincts@10": 5.89269,
+      "Gini exposition": 0.9121
+    },
+    {
+      "Modèle": "Two-Tower hybride + MMR",
+      "Precision@10": 0.03279,
+      "Recall@10": 0.32785,
+      "nDCG@10": 0.20983,
+      "HitRate@10": 0.32785,
+      "MRR@10": 0.17339,
+      "Coverage@10": 0.46067,
+      "ILD@10": 0.60731,
+      "Novelty@10": 6.63788,
+      "Thèmes distincts@10": 6.34266,
+      "Gini exposition": 0.92374
+    },
+    {
+      "Modèle": "Hybride pondéré (TT+CF)",
+      "Precision@10": 0.03582,
+      "Recall@10": 0.35815,
+      "nDCG@10": 0.2406,
+      "HitRate@10": 0.35815,
+      "MRR@10": 0.20427,
+      "Coverage@10": 0.89888,
+      "ILD@10": 0.56957,
+      "Novelty@10": 6.72745,
+      "Thèmes distincts@10": 5.94074,
+      "Gini exposition": 0.89686
+    },
+    {
+      "Modèle": "Hybride pondéré + MMR (système final)",
+      "Precision@10": 0.03541,
+      "Recall@10": 0.35411,
+      "nDCG@10": 0.2384,
+      "HitRate@10": 0.35411,
+      "MRR@10": 0.20274,
+      "Coverage@10": 0.90048,
+      "ILD@10": 0.63184,
+      "Novelty@10": 6.68039,
+      "Thèmes distincts@10": 6.59769,
+      "Gini exposition": 0.9041
+    }
+  ],
+  "tests": [
+    {
+      "comparaison": "Hybride pondéré + MMR (système final) vs Item-Based CF",
+      "diff_nDCG": 0.00944,
+      "t": 11.23541,
+      "p_value_t": 0.0,
+      "d_Cohen": 0.09229,
+      "gagnés": 634,
+      "perdus": 369,
+      "p_value_McNemar": 0.0
+    },
+    {
+      "comparaison": "Two-Tower hybride vs Two-Tower ID seul",
+      "diff_nDCG": 0.03626,
+      "t": 20.396,
+      "p_value_t": 0.0,
+      "d_Cohen": 0.16754,
+      "gagnés": 1647,
+      "perdus": 663,
+      "p_value_McNemar": 0.0
+    },
+    {
+      "comparaison": "Hybride pondéré (TT+CF) vs Two-Tower hybride",
+      "diff_nDCG": -0.00813,
+      "t": -5.9835,
+      "p_value_t": 0.0,
+      "d_Cohen": -0.04915,
+      "gagnés": 586,
+      "perdus": 752,
+      "p_value_McNemar": 1e-05
+    },
+    {
+      "comparaison": "Hybride pondéré + MMR (système final) vs Hybride pondéré (TT+CF)",
+      "diff_nDCG": 0.00151,
+      "t": 2.21602,
+      "p_value_t": 0.02671,
+      "d_Cohen": 0.0182,
+      "gagnés": 427,
+      "perdus": 399,
+      "p_value_McNemar": 0.34751
+    }
+  ],
+  "lambda": [
+    {
+      "λ": 1.0,
+      "Precision@10": 0.02326,
+      "Recall@10": 0.23258,
+      "nDCG@10": 0.13181,
+      "HitRate@10": 0.23258,
+      "MRR@10": 0.1013,
+      "Coverage@10": 0.82825,
+      "ILD@10": 0.5679,
+      "Novelty@10": 6.89569,
+      "Thèmes distincts@10": 5.92241,
+      "Gini exposition": 0.89067
+    },
+    {
+      "λ": 0.9,
+      "Precision@10": 0.02347,
+      "Recall@10": 0.23467,
+      "nDCG@10": 0.13294,
+      "HitRate@10": 0.23467,
+      "MRR@10": 0.10212,
+      "Coverage@10": 0.82825,
+      "ILD@10": 0.58778,
+      "Novelty@10": 6.84586,
+      "Thèmes distincts@10": 6.12982,
+      "Gini exposition": 0.89392
+    },
+    {
+      "λ": 0.7,
+      "Precision@10": 0.02345,
+      "Recall@10": 0.23446,
+      "nDCG@10": 0.13331,
+      "HitRate@10": 0.23446,
+      "MRR@10": 0.10259,
+      "Coverage@10": 0.84591,
+      "ILD@10": 0.63914,
+      "Novelty@10": 6.75917,
+      "Thèmes distincts@10": 6.66898,
+      "Gini exposition": 0.90129
+    },
+    {
+      "λ": 0.5,
+      "Precision@10": 0.02202,
+      "Recall@10": 0.22016,
+      "nDCG@10": 0.12615,
+      "HitRate@10": 0.22016,
+      "MRR@10": 0.09773,
+      "Coverage@10": 0.84912,
+      "ILD@10": 0.69163,
+      "Novelty@10": 6.76773,
+      "Thèmes distincts@10": 7.20606,
+      "Gini exposition": 0.90503
+    },
+    {
+      "λ": 0.3,
+      "Precision@10": 0.01868,
+      "Recall@10": 0.18676,
+      "nDCG@10": 0.11112,
+      "HitRate@10": 0.18676,
+      "MRR@10": 0.08836,
+      "Coverage@10": 0.85554,
+      "ILD@10": 0.72897,
+      "Novelty@10": 6.96543,
+      "Thèmes distincts@10": 7.64584,
+      "Gini exposition": 0.90158
+    }
+  ],
+  "ann": [
+    {
+      "Méthode": "NumPy exact (matmul)",
+      "N cours": 623,
+      "Construction (s)": 0.0,
+      "Rappel@10 vs exact": 1.0,
+      "Latence P50 (ms)": 0.0283,
+      "Latence P95 (ms)": 0.041
+    },
+    {
+      "Méthode": "FAISS IndexFlatIP (exact)",
+      "N cours": 623,
+      "Construction (s)": 0.0002,
+      "Rappel@10 vs exact": 1.0,
+      "Latence P50 (ms)": 0.0234,
+      "Latence P95 (ms)": 0.0298
+    },
+    {
+      "Méthode": "FAISS HNSW (M=32, efSearch=16)",
+      "N cours": 623,
+      "Construction (s)": 0.0311,
+      "Rappel@10 vs exact": 0.9852,
+      "Latence P50 (ms)": 0.0136,
+      "Latence P95 (ms)": 0.0177
+    },
+    {
+      "Méthode": "FAISS HNSW (M=32, efSearch=64)",
+      "N cours": 623,
+      "Construction (s)": 0.0221,
+      "Rappel@10 vs exact": 0.9994,
+      "Latence P50 (ms)": 0.0282,
+      "Latence P95 (ms)": 0.0356
+    },
+    {
+      "Méthode": "FAISS IVF (nlist=24, nprobe=1)",
+      "N cours": 623,
+      "Construction (s)": 0.0031,
+      "Rappel@10 vs exact": 0.4134,
+      "Latence P50 (ms)": 0.0091,
+      "Latence P95 (ms)": 0.0118
+    },
+    {
+      "Méthode": "FAISS IVF (nlist=24, nprobe=3)",
+      "N cours": 623,
+      "Construction (s)": 0.0025,
+      "Rappel@10 vs exact": 0.7499,
+      "Latence P50 (ms)": 0.011,
+      "Latence P95 (ms)": 0.0135
+    },
+    {
+      "Méthode": "Annoy (10 arbres)",
+      "N cours": 623,
+      "Construction (s)": 0.0088,
+      "Rappel@10 vs exact": 0.848,
+      "Latence P50 (ms)": 0.017,
+      "Latence P95 (ms)": 0.0219
+    },
+    {
+      "Méthode": "Annoy (50 arbres)",
+      "N cours": 623,
+      "Construction (s)": 0.0239,
+      "Rappel@10 vs exact": 0.9806,
+      "Latence P50 (ms)": 0.0488,
+      "Latence P95 (ms)": 0.0648
+    },
+    {
+      "Méthode": "NumPy exact (matmul)",
+      "N cours": 100000,
+      "Construction (s)": 0.0,
+      "Rappel@10 vs exact": 1.0,
+      "Latence P50 (ms)": 4.6091,
+      "Latence P95 (ms)": 5.5688
+    },
+    {
+      "Méthode": "FAISS IndexFlatIP (exact)",
+      "N cours": 100000,
+      "Construction (s)": 0.0084,
+      "Rappel@10 vs exact": 1.0,
+      "Latence P50 (ms)": 2.0804,
+      "Latence P95 (ms)": 2.3457
+    },
+    {
+      "Méthode": "FAISS HNSW (M=32, efSearch=16)",
+      "N cours": 100000,
+      "Construction (s)": 21.05,
+      "Rappel@10 vs exact": 0.7756,
+      "Latence P50 (ms)": 0.0353,
+      "Latence P95 (ms)": 0.054
+    },
+    {
+      "Méthode": "FAISS HNSW (M=32, efSearch=64)",
+      "N cours": 100000,
+      "Construction (s)": 20.0615,
+      "Rappel@10 vs exact": 0.9599,
+      "Latence P50 (ms)": 0.1143,
+      "Latence P95 (ms)": 0.155
+    },
+    {
+      "Méthode": "FAISS IVF (nlist=316, nprobe=1)",
+      "N cours": 100000,
+      "Construction (s)": 0.6202,
+      "Rappel@10 vs exact": 0.5206,
+      "Latence P50 (ms)": 0.0174,
+      "Latence P95 (ms)": 0.0234
+    },
+    {
+      "Méthode": "FAISS IVF (nlist=316, nprobe=39)",
+      "N cours": 100000,
+      "Construction (s)": 0.6016,
+      "Rappel@10 vs exact": 0.9935,
+      "Latence P50 (ms)": 0.1859,
+      "Latence P95 (ms)": 0.261
+    },
+    {
+      "Méthode": "Annoy (10 arbres)",
+      "N cours": 100000,
+      "Construction (s)": 2.5458,
+      "Rappel@10 vs exact": 0.2516,
+      "Latence P50 (ms)": 0.0485,
+      "Latence P95 (ms)": 0.0649
+    },
+    {
+      "Méthode": "Annoy (50 arbres)",
+      "N cours": 100000,
+      "Construction (s)": 8.3117,
+      "Rappel@10 vs exact": 0.6516,
+      "Latence P50 (ms)": 0.1024,
+      "Latence P95 (ms)": 0.1385
+    }
+  ],
+  "latence_bout_en_bout": {
+    "P50 (ms)": 0.9553654999763239,
+    "P95 (ms)": 1.1702903000411877,
+    "max (ms)": 1.8988830000807866
+  },
+  "donnees": {
+    "avis_bruts": 1454711,
+    "doublons_exacts_supprimes": 934764,
+    "interactions_uniques": 505621,
+    "utilisateurs": 283796,
+    "cours_catalogue": 623,
+    "cours_avec_avis": 604,
+    "sparsite": 0.9971402321026066
+  },
+  "protocoles": {
+    "global_cutoff": {
+      "cutoff": "2020-08-15",
+      "train": 454599,
+      "test_users": 14821
+    },
+    "leave_last": {
+      "cutoff": null,
+      "train": 206880,
+      "test_users": 72466
+    }
+  }
+}

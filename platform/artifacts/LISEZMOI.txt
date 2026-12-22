@@ -1,0 +1,2 @@
+Décompresser ici le contenu de platform_artifacts.zip produit par le notebook 09 (MyDrive/SR_Coursera/hybrid_results/).
+Fichiers attendus : config.json, items.csv, item_vectors.npy, item_features.npy, content_sim.npy, cooc.npy, item_counts.npy, user_tower.npz, train_stats.json, offline_metrics.json, eval_sample.json

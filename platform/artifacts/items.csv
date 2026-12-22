@@ -1,0 +1,624 @@
+course_id,name,institution,course_url,language,themes,train_count,train_mean_rating
+aboriginal-education,Aboriginal Worldviews and Education,University of Toronto,https://www.coursera.org/learn/aboriginal-education,en,Éducation & apprentissage,67,4.552
+access-control-sscp,Access Controls,(ISC)²,https://www.coursera.org/learn/access-control-sscp,en,Autres,45,4.467
+accounting-analytics,Accounting Analytics,University of Pennsylvania,https://www.coursera.org/learn/accounting-analytics,en,Data science & IA|Business & management,466,4.399
+accounting-data-analytics-python,Accounting Data Analytics with Python,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/accounting-data-analytics-python,en,Data science & IA|Programmation & informatique|Business & management,8,3.5
+actualizacion-manejo-diabetes-tipo-2,Actualización en el manejo del paciente con diabetes mellitus tipo 2,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/actualizacion-manejo-diabetes-tipo-2,es,Autres,252,4.849
+addiction-and-the-brain,The Addicted Brain,Emory University,https://www.coursera.org/learn/addiction-and-the-brain,en,Santé & bien-être,436,4.55
+addiction-treatment,Addiction Treatment: Clinical Skills for Healthcare Providers,Yale University,https://www.coursera.org/learn/addiction-treatment,en,Santé & bien-être,133,4.925
+advanced-valuation-and-strategy,"Advanced Valuation and Strategy - M&A, Private Equity, and Venture Capital",Erasmus University Rotterdam,https://www.coursera.org/learn/advanced-valuation-and-strategy,en,Business & management,187,4.572
+agile-atlassian-jira,Agile with Atlassian Jira,Atlassian,https://www.coursera.org/learn/agile-atlassian-jira,en,Autres,715,4.666
+ai-for-everyone,AI For Everyone,DeepLearning.AI,https://www.coursera.org/learn/ai-for-everyone,en,Data science & IA,7089,4.844
+ai-for-medical-diagnosis,AI for Medical Diagnosis,DeepLearning.AI,https://www.coursera.org/learn/ai-for-medical-diagnosis,en,Data science & IA|Santé & bien-être,257,4.584
+ai-for-medical-prognosis,AI for Medical Prognosis,DeepLearning.AI,https://www.coursera.org/learn/ai-for-medical-prognosis,en,Data science & IA|Santé & bien-être,86,4.744
+algorithmic-toolbox,Algorithmic Toolbox,University of California San Diego,https://www.coursera.org/learn/algorithmic-toolbox,en,Programmation & informatique,1844,4.534
+algorithms-divide-conquer,"Divide and Conquer, Sorting and Searching, and Randomized Algorithms",Stanford University,https://www.coursera.org/learn/algorithms-divide-conquer,en,Programmation & informatique,0,4.69
+american-law,An Introduction to American Law,University of Pennsylvania,https://www.coursera.org/learn/american-law,en,Sciences humaines & arts,729,4.835
+analytics-business-metrics,Business Metrics for Data-Driven Companies,Duke University,https://www.coursera.org/learn/analytics-business-metrics,en,Data science & IA|Business & management,1442,4.553
+analytics-excel,Mastering Data Analysis in Excel,Duke University,https://www.coursera.org/learn/analytics-excel,en,Data science & IA|Business & management,790,3.713
+analytics-tableau,Data Visualization and Communication with Tableau,Duke University,https://www.coursera.org/learn/analytics-tableau,en,Data science & IA|Langues & communication,0,4.69
+anatomy403-1x,Anatomy: Musculoskeletal and Integumentary Systems,University of Michigan,https://www.coursera.org/learn/anatomy403-1x,en,Santé & bien-être,250,4.82
+animal-welfare,Animal Behaviour and Welfare,The University of Edinburgh,https://www.coursera.org/learn/animal-welfare,en,Autres,795,4.806
+antibiotic-stewardship,Antibiotic Stewardship,Stanford University,https://www.coursera.org/learn/antibiotic-stewardship,en,Autres,37,4.189
+anticorrupcion-introduccion,Anticorrupción: Introducción a conceptos y perspectiva práctica,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/anticorrupcion-introduccion,es,Autres,384,4.852
+applied-data-science-capstone,Applied Data Science Capstone,IBM,https://www.coursera.org/learn/applied-data-science-capstone,en,Data science & IA|Sciences & mathématiques,579,4.508
+aprendiendo-a-aprender,Aprendiendo a aprender: Poderosas herramientas mentales con las que podrás dominar temas difíciles (Learning How to Learn),University of California San Diego,https://www.coursera.org/learn/aprendiendo-a-aprender,es,Santé & bien-être|Éducation & apprentissage,3011,4.92
+aprendiendo-programar-python,Introducción a la programación en Python I: Aprendiendo a programar con Python,Pontificia Universidad Católica de Chile,https://www.coursera.org/learn/aprendiendo-programar-python,es,Programmation & informatique,963,4.205
+arbitration-international-disputes,International Law in Action: the Arbitration of International Disputes,Universiteit Leiden,https://www.coursera.org/learn/arbitration-international-disputes,en,Sciences humaines & arts,102,4.853
+arts-heritage,Arts and Heritage Management,Università Bocconi,https://www.coursera.org/learn/arts-heritage,en,Business & management|Sciences humaines & arts,184,4.793
+astro,Astronomy: Exploring Time and Space,University of Arizona,https://www.coursera.org/learn/astro,en,Sciences & mathématiques,785,4.888
+attention-models-in-nlp,Natural Language Processing with Attention Models,DeepLearning.AI,https://www.coursera.org/learn/attention-models-in-nlp,en,Langues & communication,21,3.286
+aulaconstructivista,Hacia una práctica constructivista en el aula,Pontificia Universidad Católica de Chile,https://www.coursera.org/learn/aulaconstructivista,es,Autres,563,4.904
+autism-spectrum-disorder,Autism Spectrum Disorder,"University of California, Davis",https://www.coursera.org/learn/autism-spectrum-disorder,en,Autres,480,4.633
+autodesk-autocad-design-drafting,Autodesk Certified Professional: AutoCAD for Design and Drafting Exam Prep,Autodesk,https://www.coursera.org/learn/autodesk-autocad-design-drafting,en,Sciences humaines & arts,319,4.73
+autodesk-revit-architectural-design,Autodesk Certified Professional: Revit for Architectural Design Exam Prep,Autodesk,https://www.coursera.org/learn/autodesk-revit-architectural-design,en,Sciences humaines & arts,106,4.708
+aws-fundamentals-addressing-security-risk,AWS Fundamentals: Addressing Security Risk,Amazon Web Services,https://www.coursera.org/learn/aws-fundamentals-addressing-security-risk,en,Programmation & informatique|Santé & bien-être,251,4.163
+aws-fundamentals-going-cloud-native,AWS Fundamentals: Going Cloud-Native,Amazon Web Services,https://www.coursera.org/learn/aws-fundamentals-going-cloud-native,en,Programmation & informatique|Santé & bien-être,1771,4.679
+aws-machine-learning,Getting Started with AWS Machine Learning,Amazon Web Services,https://www.coursera.org/learn/aws-machine-learning,en,Data science & IA|Sciences humaines & arts|Éducation & apprentissage,1140,4.418
+basic-statistics,Basic Statistics,University of Amsterdam,https://www.coursera.org/learn/basic-statistics,en,Data science & IA,826,4.587
+batch-data-pipelines-gcp,Building Batch Data Pipelines on GCP,Google Cloud,https://www.coursera.org/learn/batch-data-pipelines-gcp,en,Data science & IA,129,4.256
+bayesian-statistics,Bayesian Statistics: From Concept to Data Analysis,"University of California, Santa Cruz",https://www.coursera.org/learn/bayesian-statistics,en,Data science & IA,638,4.448
+bcg-uva-darden-digital-transformation,Digital Transformation,BCG,https://www.coursera.org/learn/bcg-uva-darden-digital-transformation,en,Programmation & informatique,1044,4.798
+becoming-a-veterinarian,EDIVET: Do you have what it takes to be a veterinarian?,The University of Edinburgh,https://www.coursera.org/learn/becoming-a-veterinarian,pt,Autres,391,4.762
+beyond-the-sustainable-development-goals-addressing-sustainability-and-development,Beyond the Sustainable Development Goals (SDGs): Addressing Sustainability and Development,University of Michigan,https://www.coursera.org/learn/beyond-the-sustainable-development-goals-addressing-sustainability-and-development,en,Autres,58,4.672
+big-data-essentials,"Big Data Essentials: HDFS, MapReduce and Spark RDD",Yandex,https://www.coursera.org/learn/big-data-essentials,en,Data science & IA,126,3.484
+big-data-introduction,Introduction to Big Data,University of California San Diego,https://www.coursera.org/learn/big-data-introduction,en,Data science & IA,1991,4.567
+big-history,Big History: Connecting Knowledge,Macquarie University,https://www.coursera.org/learn/big-history,en,Sciences humaines & arts,370,4.789
+biohacking-your-brains-health,Biohacking Your Brain's Health,Emory University,https://www.coursera.org/learn/biohacking-your-brains-health,en,Santé & bien-être,236,4.703
+bioinformatics,Biology Meets Programming: Bioinformatics for Beginners,University of California San Diego,https://www.coursera.org/learn/bioinformatics,en,Programmation & informatique|Sciences & mathématiques,305,4.069
+blockchain-basics,Blockchain Basics,University at Buffalo,https://www.coursera.org/learn/blockchain-basics,en,Autres,1089,4.504
+bootstrap-4,Front-End Web UI Frameworks and Tools: Bootstrap 4,The Hong Kong University of Science and Technology,https://www.coursera.org/learn/bootstrap-4,en,Programmation & informatique,1623,4.813
+brand,"Brand Management: Aligning Business, Brand and Behaviour",London Business School,https://www.coursera.org/learn/brand,en,Business & management,1085,4.896
+bugs-101,Bugs 101: Insect-Human Interactions,University of Alberta,https://www.coursera.org/learn/bugs-101,en,Autres,296,4.963
+build-a-computer,Build a Modern Computer from First Principles: From Nand to Tetris (Project-Centered Course),Hebrew University of Jerusalem,https://www.coursera.org/learn/build-a-computer,en,Programmation & informatique|Business & management,726,4.89
+building-modern-python-applications-on-aws,Building Modern Python Applications on AWS,Amazon Web Services,https://www.coursera.org/learn/building-modern-python-applications-on-aws,en,Programmation & informatique,1,5.0
+business,English for Business and Entrepreneurship,University of Pennsylvania,https://www.coursera.org/learn/business,en,Business & management|Langues & communication,1089,4.878
+business-english-intro,Business English: Networking,University of Washington,https://www.coursera.org/learn/business-english-intro,en,Programmation & informatique|Business & management|Langues & communication,569,4.8
+business-model,Business Model Innovation,HEC Paris,https://www.coursera.org/learn/business-model,en,Business & management,83,4.735
+business-transformation-google-cloud,Business Transformation with Google Cloud,Google Cloud,https://www.coursera.org/learn/business-transformation-google-cloud,en,Programmation & informatique|Business & management,181,4.718
+c-for-everyone,C for Everyone: Programming Fundamentals,"University of California, Santa Cruz",https://www.coursera.org/learn/c-for-everyone,en,Programmation & informatique|Santé & bien-être,834,4.55
+c-plus-plus-white,Основы разработки на C++: белый пояс,Moscow Institute of Physics and Technology,https://www.coursera.org/learn/c-plus-plus-white,ru,Programmation & informatique,340,4.741
+camino-excelencia-gestion-proyectos,Camino a la Excelencia en Gestión de Proyectos,Pontificia Universidad Católica de Chile,https://www.coursera.org/learn/camino-excelencia-gestion-proyectos,es,Business & management,1715,4.568
+cancer,Introduction to the Biology of Cancer,Johns Hopkins University,https://www.coursera.org/learn/cancer,en,Sciences & mathématiques,988,4.807
+careerdevelopment,English for Career Development,University of Pennsylvania,https://www.coursera.org/learn/careerdevelopment,en,Langues & communication,2907,4.865
+cats-and-dogs,The Truth About Cats and Dogs,The University of Edinburgh,https://www.coursera.org/learn/cats-and-dogs,en,Autres,426,4.77
+challenging-forensic-science,Challenging Forensic Science: How Science Should Speak to Court,University of Lausanne,https://www.coursera.org/learn/challenging-forensic-science,en,Langues & communication|Sciences & mathématiques,67,4.851
+change-management,Leading transformations: Manage change,Macquarie University,https://www.coursera.org/learn/change-management,en,Autres,55,4.309
+changing-global-order,The Changing Global Order,Universiteit Leiden,https://www.coursera.org/learn/changing-global-order,en,Autres,0,4.69
+chemicals-health,Chemicals and Health,Johns Hopkins University,https://www.coursera.org/learn/chemicals-health,en,Santé & bien-être,195,4.795
+child-development,Understanding child development: from synapse to society,Utrecht University,https://www.coursera.org/learn/child-development,en,Autres,44,4.636
+childnutrition,Child Nutrition and Cooking,Stanford University,https://www.coursera.org/learn/childnutrition,en,Santé & bien-être,2082,4.773
+childrens-rights,Children's Human Rights - An Interdisciplinary Introduction,University of Geneva,https://www.coursera.org/learn/childrens-rights,en,Autres,336,4.628
+ciencia-computacao-python-conceitos,Introdução à Ciência da Computação com Python Parte 1,Universidade de São Paulo,https://www.coursera.org/learn/ciencia-computacao-python-conceitos,pt,Programmation & informatique|Sciences humaines & arts,1386,4.867
+circular-economy,Circular Economy - Sustainable Materials Management,Delft University of Technology,https://www.coursera.org/learn/circular-economy,en,Business & management,0,4.69
+classical-sociological-theory,Classical Sociological Theory,University of Amsterdam,https://www.coursera.org/learn/classical-sociological-theory,en,Autres,514,4.868
+classification-vector-spaces-in-nlp,Natural Language Processing with Classification and Vector Spaces,DeepLearning.AI,https://www.coursera.org/learn/classification-vector-spaces-in-nlp,en,Langues & communication,328,4.402
+clinical-data-management,Data Management for Clinical Research,Vanderbilt University,https://www.coursera.org/learn/clinical-data-management,en,Data science & IA|Business & management|Santé & bien-être,272,4.739
+clinical-research,Understanding Clinical Research: Behind the Statistics,University of Cape Town,https://www.coursera.org/learn/clinical-research,en,Data science & IA|Santé & bien-être,625,4.834
+clinical-terminology,Clinical Terminology for International and U.S. Students,University of Pittsburgh,https://www.coursera.org/learn/clinical-terminology,en,Santé & bien-être,400,4.815
+clinical-trials,Design and Interpretation of Clinical Trials,Johns Hopkins University,https://www.coursera.org/learn/clinical-trials,en,Santé & bien-être|Sciences humaines & arts,471,4.737
+clinicalsimulations,Essentials in Clinical Simulations Across the Health Professions,The George Washington University,https://www.coursera.org/learn/clinicalsimulations,en,Santé & bien-être,156,4.814
+cloud-azure-intro,Getting Started with Azure,LearnQuest,https://www.coursera.org/learn/cloud-azure-intro,en,Sciences humaines & arts,63,4.286
+cloud-infrastructure-design-process,Reliable Google Cloud Infrastructure: Design and Process,Google Cloud,https://www.coursera.org/learn/cloud-infrastructure-design-process,en,Programmation & informatique|Sciences humaines & arts,546,4.652
+communication-strategies-virtual-age,Communication Strategies for a Virtual Age,University of Toronto,https://www.coursera.org/learn/communication-strategies-virtual-age,en,Langues & communication,852,4.847
+community-organizing,Community Organizing for Social Justice,University of Michigan,https://www.coursera.org/learn/community-organizing,en,Autres,32,4.531
+company-future-management,Managing the Company of the Future,London Business School,https://www.coursera.org/learn/company-future-management,en,Autres,817,4.842
+competencias-digitales-ofimatica,"Competencias digitales. Herramientas de ofimática (Microsoft Word, Excel, Power Point)",Universitat Autònoma de Barcelona,https://www.coursera.org/learn/competencias-digitales-ofimatica,es,Programmation & informatique|Business & management,1108,4.785
+competencias-lab,"Competencias Laborales: Perfiles, Evaluación y Capacitación.",Universidad de Chile,https://www.coursera.org/learn/competencias-lab,es,Autres,87,4.31
+computational-neuroscience,Computational Neuroscience,University of Washington,https://www.coursera.org/learn/computational-neuroscience,en,Sciences & mathématiques,177,4.548
+computational-thinking-problem-solving,Computational Thinking for Problem Solving,University of Pennsylvania,https://www.coursera.org/learn/computational-thinking-problem-solving,en,Autres,257,4.623
+computer-networking,The Bits and Bytes of Computer Networking,Google,https://www.coursera.org/learn/computer-networking,en,Programmation & informatique,4574,4.634
+construction-project-management,Construction Project Management,Columbia University,https://www.coursera.org/learn/construction-project-management,en,Business & management,835,4.758
+contabilidad,Contabilidad para no contadores,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/contabilidad,es,Autres,2507,4.765
+contact-tracing-for-covid-19,Population Health During A Pandemic: Contact Tracing and Beyond,University of Houston,https://www.coursera.org/learn/contact-tracing-for-covid-19,en,Santé & bien-être,118,4.797
+containerized-apps-on-aws,Building Containerized Applications on AWS,Amazon Web Services,https://www.coursera.org/learn/containerized-apps-on-aws,en,Autres,44,4.318
+contemporary-art,What Is Contemporary Art?,The Museum of Modern Art,https://www.coursera.org/learn/contemporary-art,en,Sciences humaines & arts,290,4.752
+content-marketing,The Strategy of Content Marketing,"University of California, Davis",https://www.coursera.org/learn/content-marketing,en,Business & management,810,4.468
+contracts-1,American Contract Law I,Yale University,https://www.coursera.org/learn/contracts-1,en,Sciences humaines & arts,102,4.853
+contrats,Rédaction de contrats,University of Geneva,https://www.coursera.org/learn/contrats,es,Autres,141,4.844
+conversational-experiences-dialogflow,Building Conversational Experiences with Dialogflow,Google Cloud,https://www.coursera.org/learn/conversational-experiences-dialogflow,en,Autres,225,4.24
+convolutional-neural-networks,Convolutional Neural Networks,DeepLearning.AI,https://www.coursera.org/learn/convolutional-neural-networks,en,Data science & IA|Programmation & informatique,1269,3.86
+convolutional-neural-networks-tensorflow,Convolutional Neural Networks in TensorFlow,DeepLearning.AI,https://www.coursera.org/learn/convolutional-neural-networks-tensorflow,en,Data science & IA|Programmation & informatique,802,4.47
+corp-sustainability,Corporate Sustainability. Understanding and Seizing the Strategic Opportunity,Università Bocconi,https://www.coursera.org/learn/corp-sustainability,en,Autres,90,4.633
+corporate-commercial-law-part1,Corporate & Commercial Law I: Contracts & Employment Law,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/corporate-commercial-law-part1,en,Sciences humaines & arts,108,4.843
+corporate-finance-essentials,Corporate Finance Essentials,IESE Business School,https://www.coursera.org/learn/corporate-finance-essentials,en,Business & management,572,4.855
+corporatestrategy,Corporate Strategy,UCL School of Management,https://www.coursera.org/learn/corporatestrategy,en,Business & management,143,4.874
+correccion-estilo-variaciones,"Corrección, estilo y  variaciones de la lengua española",Universitat Autònoma de Barcelona,https://www.coursera.org/learn/correccion-estilo-variaciones,es,Autres,367,4.736
+countering-terror-violent-extremism,New Approaches to Countering Terror: Countering Violent Extremism,"University of Maryland, College Park",https://www.coursera.org/learn/countering-terror-violent-extremism,en,Autres,25,4.84
+covid-19-contact-tracing-for-nursing-professionals,COVID-19 Contact Tracing For Nursing Professionals,University of Houston,https://www.coursera.org/learn/covid-19-contact-tracing-for-nursing-professionals,en,Santé & bien-être,7,4.429
+covid-19-what-you-need-to-know,COVID-19: What You Need to Know (CME Eligible),Osmosis,https://www.coursera.org/learn/covid-19-what-you-need-to-know,en,Santé & bien-être,1335,4.84
+craft-of-plot,Creative Writing: The Craft of Plot,Wesleyan University,https://www.coursera.org/learn/craft-of-plot,en,Langues & communication,1036,4.653
+crash-course-in-causality,A Crash Course in Causality:  Inferring Causal Effects from Observational Data,University of Pennsylvania,https://www.coursera.org/learn/crash-course-in-causality,en,Data science & IA,92,4.62
+creative-problem-solving,Creative Problem Solving,University of Minnesota,https://www.coursera.org/learn/creative-problem-solving,en,Autres,511,4.458
+creative-thinking-techniques-and-tools-for-success,Creative Thinking: Techniques and Tools for Success,Imperial College London,https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success,en,Autres,661,4.747
+crypto,Cryptography I,Stanford University,https://www.coursera.org/learn/crypto,en,Autres,663,4.786
+cs-fundamentals-1,Object-Oriented Data Structures in C++,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/cs-fundamentals-1,en,Data science & IA|Programmation & informatique,382,4.61
+cs-fundamentals-2,Ordered Data Structures,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/cs-fundamentals-2,en,Data science & IA,97,4.67
+cultural-competence-aboriginal-sydney,Cultural Competence - Aboriginal Sydney,The University of Sydney,https://www.coursera.org/learn/cultural-competence-aboriginal-sydney,en,Autres,44,4.75
+curanderismo-plants,Curanderismo: Traditional Healing Using Plants,University of New Mexico,https://www.coursera.org/learn/curanderismo-plants,en,Autres,3,1.0
+customer-segmentation-prospecting,Customer Segmentation and Prospecting,Northwestern University,https://www.coursera.org/learn/customer-segmentation-prospecting,en,Autres,161,4.72
+cybersecurity-compliance-framework-system-administration,Cybersecurity Compliance Framework & System Administration,IBM,https://www.coursera.org/learn/cybersecurity-compliance-framework-system-administration,en,Programmation & informatique,175,4.509
+cybersecurity-roles-processes-operating-system-security,"Cybersecurity Roles, Processes & Operating System Security",IBM,https://www.coursera.org/learn/cybersecurity-roles-processes-operating-system-security,en,Programmation & informatique,344,4.407
+dairy-production,Dairy Production and Management,The Pennsylvania State University,https://www.coursera.org/learn/dairy-production,en,Business & management,0,4.69
+data-analysis-with-python,Data Analysis with Python,IBM,https://www.coursera.org/learn/data-analysis-with-python,en,Data science & IA|Programmation & informatique,1706,4.427
+data-analytics-for-lean-six-sigma,Data Analytics for Lean Six Sigma,University of Amsterdam,https://www.coursera.org/learn/data-analytics-for-lean-six-sigma,en,Data science & IA,676,4.879
+data-lakes-data-warehouses-gcp,Modernizing Data Lakes and Data Warehouses with GCP,Google Cloud,https://www.coursera.org/learn/data-lakes-data-warehouses-gcp,en,Data science & IA,223,4.601
+data-management,Research Data Management and Sharing,The University of Edinburgh,https://www.coursera.org/learn/data-management,en,Data science & IA|Business & management,128,4.688
+data-science-course,A Crash Course in Data Science,Johns Hopkins University,https://www.coursera.org/learn/data-science-course,en,Data science & IA|Sciences & mathématiques,0,4.69
+data-science-k-means-clustering-python,Foundations of Data Science: K-Means Clustering in Python,University of London,https://www.coursera.org/learn/data-science-k-means-clustering-python,en,Data science & IA|Programmation & informatique|Sciences & mathématiques,80,4.6
+data-science-methodology,Data Science Methodology,IBM,https://www.coursera.org/learn/data-science-methodology,en,Data science & IA|Sciences & mathématiques,1676,4.334
+data-scientists-tools,The Data Scientist’s Toolbox,Johns Hopkins University,https://www.coursera.org/learn/data-scientists-tools,en,Data science & IA,5746,4.486
+data-visualization-tableau,Fundamentals of Visualization with Tableau,"University of California, Davis",https://www.coursera.org/learn/data-visualization-tableau,en,Santé & bien-être,944,4.303
+database-management,Database Management Essentials,University of Colorado System,https://www.coursera.org/learn/database-management,en,Data science & IA|Business & management,536,4.481
+datasciencemathskills,Data Science Math Skills,Duke University,https://www.coursera.org/learn/datasciencemathskills,en,Data science & IA|Sciences & mathématiques,1726,4.447
+decision-making,Data-driven Decision Making,PwC,https://www.coursera.org/learn/decision-making,en,Data science & IA,932,4.508
+deep-neural-network,"Improving Deep Neural Networks: Hyperparameter tuning, Regularization and Optimization",DeepLearning.AI,https://www.coursera.org/learn/deep-neural-network,en,Data science & IA|Programmation & informatique,5911,4.8
+democracia,Democracia y decisiones públicas. Introducción al análisis de políticas públicas,Universitat Autònoma de Barcelona,https://www.coursera.org/learn/democracia,es,Autres,433,4.859
+dental-medicine-penn,Introduction to Dental Medicine,University of Pennsylvania,https://www.coursera.org/learn/dental-medicine-penn,en,Santé & bien-être,211,4.853
+dentistry101,Dentistry 101,University of Michigan,https://www.coursera.org/learn/dentistry101,en,Autres,32,4.844
+dermatology,Dermatology: Trip to skin,Novosibirsk State University ,https://www.coursera.org/learn/dermatology,en,Autres,77,4.078
+design-strategy,Design-Led Strategy: Design thinking for business strategy and entrepreneurship,The University of Sydney,https://www.coursera.org/learn/design-strategy,en,Business & management|Sciences humaines & arts,135,4.622
+develop-your-musicianship,Developing Your Musicianship,Berklee College of Music,https://www.coursera.org/learn/develop-your-musicianship,en,Sciences humaines & arts,308,4.847
+devops-culture-and-mindset,DevOps Culture and Mindset,"University of California, Davis",https://www.coursera.org/learn/devops-culture-and-mindset,en,Santé & bien-être|Sciences humaines & arts,74,4.811
+digital-advertising-landscape,Introduction to the Digital Advertising Landscape,University of Colorado Boulder,https://www.coursera.org/learn/digital-advertising-landscape,en,Programmation & informatique,45,4.489
+digital-analytics,Digital Marketing Analytics in Practice,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/digital-analytics,en,Data science & IA|Programmation & informatique|Business & management,0,4.69
+digital-business-models,Digital Business Models,Lund University,https://www.coursera.org/learn/digital-business-models,en,Programmation & informatique|Business & management,109,4.495
+dino101,Dino 101: Dinosaur Paleobiology,University of Alberta,https://www.coursera.org/learn/dino101,en,Sciences & mathématiques,738,4.923
+discrete-optimization,Discrete Optimization,The University of Melbourne,https://www.coursera.org/learn/discrete-optimization,en,Autres,120,4.833
+diversity-inclusion-workplace,Diversity and inclusion in the workplace,ESSEC Business School,https://www.coursera.org/learn/diversity-inclusion-workplace,en,Autres,119,4.655
+django-database-web-apps,Web Application Technologies and Django,University of Michigan,https://www.coursera.org/learn/django-database-web-apps,en,Programmation & informatique,132,4.629
+dog-emotion-and-cognition,Dog Emotion and Cognition,Duke University,https://www.coursera.org/learn/dog-emotion-and-cognition,en,Autres,1030,4.656
+droits-de-lhomme,Introduction aux Droits de l’Homme,University of Geneva,https://www.coursera.org/learn/droits-de-lhomme,es,Autres,415,4.858
+drug-commercialization,Drug Commercialization,University of California San Diego,https://www.coursera.org/learn/drug-commercialization,en,Autres,150,4.607
+drug-development,Drug Development,University of California San Diego,https://www.coursera.org/learn/drug-development,en,Autres,313,4.521
+drug-discovery,Drug Discovery,University of California San Diego,https://www.coursera.org/learn/drug-discovery,en,Autres,386,4.58
+ds,Fundamentals of Scalable Data Science,IBM,https://www.coursera.org/learn/ds,en,Data science & IA|Santé & bien-être|Sciences & mathématiques,354,3.997
+duke-behavioral-finance,Behavioral Finance,Duke University,https://www.coursera.org/learn/duke-behavioral-finance,en,Business & management,608,4.12
+duke-programming-web,"Programming Foundations with JavaScript, HTML and CSS",Duke University,https://www.coursera.org/learn/duke-programming-web,en,Programmation & informatique,2185,4.535
+dyslexia-difficulties,Supporting children with difficulties in reading and writing,University of London,https://www.coursera.org/learn/dyslexia-difficulties,en,Langues & communication,367,4.747
+ecology-conservation,Ecology: Ecosystem Dynamics and Conservation,Howard Hughes Medical Institute ,https://www.coursera.org/learn/ecology-conservation,en,Sciences & mathématiques,506,4.852
+edinburgh-music-theory,Fundamentals of Music Theory,The University of Edinburgh,https://www.coursera.org/learn/edinburgh-music-theory,en,Santé & bien-être|Sciences humaines & arts,0,4.69
+effective-compliance-programs,Effective Compliance Programs,University of Pennsylvania,https://www.coursera.org/learn/effective-compliance-programs,en,Autres,53,4.906
+einstein-relativity,Understanding Einstein: The Special Theory of Relativity,Stanford University,https://www.coursera.org/learn/einstein-relativity,en,Autres,684,4.901
+elearning,e-Learning Ecologies: Innovative Approaches to Teaching and Learning for the Digital Age,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/elearning,pt,Programmation & informatique|Éducation & apprentissage,83,4.542
+electricity,Electric Industry Operations and Markets,Duke University,https://www.coursera.org/learn/electricity,en,Autres,164,4.683
+electronics,Introduction to Electronics,Georgia Institute of Technology,https://www.coursera.org/learn/electronics,en,Autres,358,4.67
+embedded-software-hardware,Embedded Software and Hardware Architecture,University of Colorado Boulder,https://www.coursera.org/learn/embedded-software-hardware,en,Programmation & informatique,57,4.368
+emt-foundations,EMT Foundations,University of Colorado System,https://www.coursera.org/learn/emt-foundations,en,Autres,120,4.842
+enfant-developpement,Développement psychologique de l'enfant,University of Geneva,https://www.coursera.org/learn/enfant-developpement,es,Autres,107,4.916
+engineering-health-yoga-physiology,Engineering Health: Introduction to Yoga and Physiology,New York University,https://www.coursera.org/learn/engineering-health-yoga-physiology,en,Santé & bien-être,77,4.701
+engineering-mechanics-statics,Introduction to Engineering Mechanics,Georgia Institute of Technology,https://www.coursera.org/learn/engineering-mechanics-statics,en,Autres,723,4.766
+english-composition,English Composition I,Duke University,https://www.coursera.org/learn/english-composition,en,Langues & communication,179,4.57
+english-principles,Teach English Now! Foundational Principles,Arizona State University,https://www.coursera.org/learn/english-principles,en,Langues & communication,2633,4.913
+enlinea,Cursos en línea: modelo para armar,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/enlinea,es,Autres,58,4.897
+enterprise-architecture,Enterprise Architecture,Peter the Great St. Petersburg Polytechnic University,https://www.coursera.org/learn/enterprise-architecture,en,Autres,33,4.545
+entrepreneur-changement,Devenir entrepreneur du changement,HEC Paris,https://www.coursera.org/learn/entrepreneur-changement,fr,Business & management,177,4.746
+entrepreneurship-strategy,Entrepreneurship Strategy: From Ideation to Exit,HEC Paris,https://www.coursera.org/learn/entrepreneurship-strategy,en,Business & management,3,1.0
+entreprise-changement-climatique,Entreprise et changement climatique,ESSEC Business School,https://www.coursera.org/learn/entreprise-changement-climatique,fr,Autres,2,5.0
+environmental-law,Introduction to Environmental Law and Policy,The University of North Carolina at Chapel Hill,https://www.coursera.org/learn/environmental-law,en,Santé & bien-être|Sciences humaines & arts,519,4.871
+epidemic-pandemic-outbreak,"Epidemics, Pandemics and Outbreaks",University of Pittsburgh,https://www.coursera.org/learn/epidemic-pandemic-outbreak,en,Autres,466,4.736
+epidemiology,Epidemiology: The Basic Science of Public Health,The University of North Carolina at Chapel Hill,https://www.coursera.org/learn/epidemiology,en,Santé & bien-être|Sciences & mathématiques,844,4.652
+epidemiology-tools,Essential Epidemiologic Tools for Public Health Practice,Johns Hopkins University,https://www.coursera.org/learn/epidemiology-tools,en,Santé & bien-être,454,4.637
+epigenetics,Epigenetic Control of Gene Expression,The University of Melbourne,https://www.coursera.org/learn/epigenetics,en,Autres,3,1.0
+equine,Equine Welfare and Management,"University of California, Davis",https://www.coursera.org/learn/equine,en,Business & management,56,4.893
+erasmus-econometrics,Econometrics: Methods and Applications,Erasmus University Rotterdam,https://www.coursera.org/learn/erasmus-econometrics,en,Autres,199,4.477
+essentials-global-health,Essentials of Global Health,Yale University,https://www.coursera.org/learn/essentials-global-health,en,Santé & bien-être,281,4.858
+estrategia-marketing-digital,Marketing Digital,Universidade de São Paulo,https://www.coursera.org/learn/estrategia-marketing-digital,en,Programmation & informatique|Business & management,428,4.713
+etudier-en-france,Étudier en France: French Intermediate course B1-B2,École Polytechnique,https://www.coursera.org/learn/etudier-en-france,es,Langues & communication,817,4.845
+european-law-fundamentals,European Business Law: Understanding the Fundamentals,Lund University,https://www.coursera.org/learn/european-law-fundamentals,en,Business & management|Santé & bien-être|Sciences humaines & arts,141,4.709
+everyday-chinese-medicine,Everyday Chinese Medicine,The Chinese University of Hong Kong,https://www.coursera.org/learn/everyday-chinese-medicine,en,Santé & bien-être|Langues & communication,171,4.708
+everyday-excel-part-1,"Everyday Excel, Part 1",University of Colorado Boulder,https://www.coursera.org/learn/everyday-excel-part-1,en,Business & management|Sciences humaines & arts,303,4.756
+everyday-excel-part-2,"Everyday Excel, Part 2",University of Colorado Boulder,https://www.coursera.org/learn/everyday-excel-part-2,en,Business & management|Sciences humaines & arts,40,4.95
+everyday-parenting,Everyday Parenting: The ABCs of Child Rearing,Yale University,https://www.coursera.org/learn/everyday-parenting,en,Autres,595,4.929
+excel-advanced,Excel Skills for Business: Advanced,Macquarie University,https://www.coursera.org/learn/excel-advanced,en,Business & management,797,4.681
+excel-aplicado-negocios-avanzado,Excel aplicado a los negocios (Nivel Avanzado),Universidad Austral,https://www.coursera.org/learn/excel-aplicado-negocios-avanzado,es,Business & management,638,4.718
+excel-data-analysis,Introduction to Data Analysis Using Excel,Rice University,https://www.coursera.org/learn/excel-data-analysis,en,Data science & IA|Business & management,1516,4.679
+excel-data-analysis-fundamentals,Excel Fundamentals for Data Analysis,Macquarie University,https://www.coursera.org/learn/excel-data-analysis-fundamentals,en,Data science & IA|Business & management|Santé & bien-être,97,4.588
+excel-essentials,Excel Skills for Business: Essentials,Macquarie University,https://www.coursera.org/learn/excel-essentials,en,Business & management,7084,4.888
+excel-intermediate-1,Excel Skills for Business: Intermediate I,Macquarie University,https://www.coursera.org/learn/excel-intermediate-1,en,Business & management,2170,4.896
+excel-intermediate-2,Excel Skills for Business: Intermediate II,Macquarie University,https://www.coursera.org/learn/excel-intermediate-2,en,Business & management,995,4.731
+excel-para-negocios,Fundamentos de Excel para Negocios,Universidad Austral,https://www.coursera.org/learn/excel-para-negocios,es,Business & management,1241,4.806
+excel-vba-for-creative-problem-solving-part-1,"Excel/VBA for Creative Problem Solving, Part 1",University of Colorado Boulder,https://www.coursera.org/learn/excel-vba-for-creative-problem-solving-part-1,en,Business & management|Sciences humaines & arts,728,4.817
+excellence-operationnelle,L'excellence opérationnelle en pratique,ESSEC Business School,https://www.coursera.org/learn/excellence-operationnelle,es,Business & management,98,4.735
+exploring-renewable-energy,Exploring Renewable Energy Schemes,University of Pennsylvania,https://www.coursera.org/learn/exploring-renewable-energy,en,Autres,62,4.79
+exposure-photography,"Cameras, Exposure, and Photography",Michigan State University,https://www.coursera.org/learn/exposure-photography,en,Sciences humaines & arts,1064,4.73
+family-planning,Personal & Family Financial Planning,University of Florida,https://www.coursera.org/learn/family-planning,en,Business & management,380,4.605
+fashion-design,Fashion as Design,The Museum of Modern Art,https://www.coursera.org/learn/fashion-design,en,Sciences humaines & arts,529,4.828
+fe-exam,Fundamentals of Engineering Exam Review,Georgia Institute of Technology,https://www.coursera.org/learn/fe-exam,en,Santé & bien-être,132,4.394
+feminism-social-justice,Feminism and Social Justice,"University of California, Santa Cruz",https://www.coursera.org/learn/feminism-social-justice,en,Autres,775,4.822
+finance-for-non-finance,Finance for Non-Finance Professionals,Rice University,https://www.coursera.org/learn/finance-for-non-finance,en,Business & management,367,4.812
+finance-for-non-financial-managers,Finance for Non-Financial Managers,Emory University,https://www.coursera.org/learn/finance-for-non-financial-managers,en,Business & management,69,4.13
+finance-fundamentals,Fundamentals of Finance,University of Pennsylvania,https://www.coursera.org/learn/finance-fundamentals,en,Business & management|Santé & bien-être,9,3.889
+finance-healthcare-managers,Financial Acumen for Non-Financial Managers,University of Pennsylvania,https://www.coursera.org/learn/finance-healthcare-managers,en,Business & management,107,4.252
+financial-engineering-1,Financial Engineering and Risk Management Part I,Columbia University,https://www.coursera.org/learn/financial-engineering-1,en,Business & management|Sciences humaines & arts,405,4.36
+financial-markets-global,Financial Markets,Yale University,https://www.coursera.org/learn/financial-markets-global,en,Business & management,3042,4.815
+financial-planning,Financial Planning for Young Adults,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/financial-planning,en,Business & management,82,4.415
+finanzas-empresariales,Fundamentos de Finanzas Empresariales,Universidad de los Andes,https://www.coursera.org/learn/finanzas-empresariales,es,Autres,1416,4.9
+finanzas-personales,Finanzas personales,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/finanzas-personales,en,Autres,2547,4.804
+finding-purpose-and-meaning-in-life,Finding Purpose and Meaning In Life: Living for What Matters Most,University of Michigan,https://www.coursera.org/learn/finding-purpose-and-meaning-in-life,en,Autres,293,4.795
+fintechlawandpolicy,FinTech Law and Policy,Duke University,https://www.coursera.org/learn/fintechlawandpolicy,en,Sciences humaines & arts,109,4.826
+fondamentaux-negociation,Les Fondamentaux de la Négociation,ESSEC Business School,https://www.coursera.org/learn/fondamentaux-negociation,es,Autres,73,4.863
+food-and-health,Stanford Introduction to Food and Health,Stanford University,https://www.coursera.org/learn/food-and-health,en,Santé & bien-être,4809,4.696
+food-beverage-management,Food & Beverage Management,Università Bocconi,https://www.coursera.org/learn/food-beverage-management,en,Business & management|Santé & bien-être,711,4.817
+forensic-accounting,Forensic Accounting and Fraud Examination,West Virginia University,https://www.coursera.org/learn/forensic-accounting,en,Business & management,867,4.701
+forensic-science,Introduction to Forensic Science,"Nanyang Technological University, Singapore",https://www.coursera.org/learn/forensic-science,en,Sciences & mathématiques,344,4.846
+foundations-big-data-analysis-sql,Foundations for Big Data Analysis with SQL,Cloudera,https://www.coursera.org/learn/foundations-big-data-analysis-sql,en,Data science & IA,155,4.839
+foundations-of-mindfulness,Foundations of Mindfulness,Rice University,https://www.coursera.org/learn/foundations-of-mindfulness,en,Santé & bien-être,39,4.821
+front-end-react,Front-End Web Development with React,The Hong Kong University of Science and Technology,https://www.coursera.org/learn/front-end-react,en,Programmation & informatique,567,4.605
+fundamental-machine-learning-healthcare,Fundamentals of Machine Learning for Healthcare,Stanford University,https://www.coursera.org/learn/fundamental-machine-learning-healthcare,en,Data science & IA|Santé & bien-être|Éducation & apprentissage,10,4.9
+fundamentals-of-graphic-design,Fundamentals of Graphic Design,California Institute of the Arts,https://www.coursera.org/learn/fundamentals-of-graphic-design,en,Santé & bien-être|Sciences humaines & arts,2765,4.782
+fundamentals-of-reinforcement-learning,Fundamentals of Reinforcement Learning,Alberta Machine Intelligence Institute,https://www.coursera.org/learn/fundamentals-of-reinforcement-learning,en,Santé & bien-être|Éducation & apprentissage,375,4.688
+game-development,Introduction to Game Development,Michigan State University,https://www.coursera.org/learn/game-development,en,Sciences humaines & arts,1233,4.758
+game-theory-1,Game Theory,Stanford University,https://www.coursera.org/learn/game-theory-1,en,Sciences humaines & arts,0,4.69
+gamification,Gamification,University of Pennsylvania,https://www.coursera.org/learn/gamification,en,Autres,667,4.754
+gcp-big-data-ml-fundamentals,Google Cloud Platform Big Data and Machine Learning Fundamentals,Google Cloud,https://www.coursera.org/learn/gcp-big-data-ml-fundamentals,en,Data science & IA|Programmation & informatique|Santé & bien-être|Éducation & apprentissage,2052,4.557
+gcp-exploring-preparing-data-bigquery,Exploring ​and ​Preparing ​your ​Data with BigQuery,Google Cloud,https://www.coursera.org/learn/gcp-exploring-preparing-data-bigquery,en,Data science & IA,324,4.466
+gcp-fundamentals,Google Cloud Platform Fundamentals: Core Infrastructure,Google Cloud,https://www.coursera.org/learn/gcp-fundamentals,en,Programmation & informatique|Santé & bien-être,5650,4.695
+gcp-infrastructure-core-services,Essential Google Cloud Infrastructure: Core Services,Google Cloud,https://www.coursera.org/learn/gcp-infrastructure-core-services,en,Programmation & informatique,742,4.652
+gcp-infrastructure-foundation,Essential Google Cloud Infrastructure: Foundation,Google Cloud,https://www.coursera.org/learn/gcp-infrastructure-foundation,en,Programmation & informatique,1454,4.707
+gcp-infrastructure-scaling-automation,Elastic Google Cloud Infrastructure: Scaling and Automation,Google Cloud,https://www.coursera.org/learn/gcp-infrastructure-scaling-automation,en,Programmation & informatique,649,4.586
+gender-sexuality,Gender and Sexuality: Diversity and Inclusion in the Workplace,University of Pittsburgh,https://www.coursera.org/learn/gender-sexuality,en,Autres,123,4.65
+genetics-evolution,Introduction to Genetics and Evolution,Duke University,https://www.coursera.org/learn/genetics-evolution,en,Sciences & mathématiques,262,4.84
+geopolitics-europe,Geopolitics of Europe,Sciences Po,https://www.coursera.org/learn/geopolitics-europe,en,Autres,83,3.735
+gestion-organizaciones-efectivas,Gestión de organizaciones efectivas,Pontificia Universidad Católica de Chile,https://www.coursera.org/learn/gestion-organizaciones-efectivas,es,Autres,612,4.755
+gestionar-personas,Claves para Gestionar Personas,IESE Business School,https://www.coursera.org/learn/gestionar-personas,es,Autres,641,4.849
+gestionempresarialpyme,Gestión Empresarial Exitosa para Pymes,Pontificia Universidad Católica de Chile,https://www.coursera.org/learn/gestionempresarialpyme,es,Autres,1747,4.857
+getinmooc,Get Interactive: Practical Teaching with Technology,University of London,https://www.coursera.org/learn/getinmooc,en,Éducation & apprentissage,178,4.781
+getting-started-with-essay-writing,Getting Started with Essay Writing,"University of California, Irvine",https://www.coursera.org/learn/getting-started-with-essay-writing,en,Langues & communication|Sciences humaines & arts,689,4.673
+getting-started-with-google-sheets,Getting Started with Google Sheets,Google Cloud,https://www.coursera.org/learn/getting-started-with-google-sheets,en,Sciences humaines & arts,184,4.56
+getting-started-with-tensor-flow2,Getting started with TensorFlow 2,Imperial College London,https://www.coursera.org/learn/getting-started-with-tensor-flow2,en,Data science & IA|Sciences humaines & arts,51,4.882
+gis,Fundamentals of GIS,"University of California, Davis",https://www.coursera.org/learn/gis,en,Santé & bien-être,1177,4.86
+global-diplomacy,Global Diplomacy – Diplomacy in the Modern World,University of London,https://www.coursera.org/learn/global-diplomacy,en,Autres,765,4.638
+global-diplomacy-un,Global Diplomacy: the United Nations in the World,University of London,https://www.coursera.org/learn/global-diplomacy-un,en,Autres,289,4.678
+global-energy,Politics and Economics of International Energy,Sciences Po,https://www.coursera.org/learn/global-energy,en,Business & management,317,4.719
+global-environmental-management,Global Environmental Management,Technical University of Denmark (DTU),https://www.coursera.org/learn/global-environmental-management,en,Business & management|Santé & bien-être,283,4.657
+global-financial-crisis,The Global Financial Crisis,Yale University,https://www.coursera.org/learn/global-financial-crisis,en,Business & management,408,4.855
+global-financial-markets-instruments,Global Financial Markets and Instruments,Rice University,https://www.coursera.org/learn/global-financial-markets-instruments,en,Business & management,260,4.312
+global-sustainable-development,"The Sustainable Development Goals – A global, transdisciplinary vision for the future",University of Copenhagen,https://www.coursera.org/learn/global-sustainable-development,en,Autres,653,4.795
+globalenergyandclimatepolicy,Global Energy and Climate Policy,University of London,https://www.coursera.org/learn/globalenergyandclimatepolicy,en,Sciences & mathématiques,103,4.621
+golang-getting-started,Getting Started with Go,"University of California, Irvine",https://www.coursera.org/learn/golang-getting-started,en,Sciences humaines & arts,312,4.407
+golang-webservices-1,Разработка веб-сервисов на Go - основы языка,Moscow Institute of Physics and Technology,https://www.coursera.org/learn/golang-webservices-1,ru,Autres,92,4.685
+google-cbrs-cpi-training,Become a CBRS Certified Professional Installer by Google,Google - Spectrum Sharing,https://www.coursera.org/learn/google-cbrs-cpi-training,en,Autres,32,4.812
+google-cloud-java-spring,Building Scalable Java Microservices with Spring Boot and Spring Cloud,Google Cloud,https://www.coursera.org/learn/google-cloud-java-spring,en,Programmation & informatique,193,3.943
+google-cloud-product-fundamentals,Google Cloud Product Fundamentals,Google Cloud,https://www.coursera.org/learn/google-cloud-product-fundamentals,en,Programmation & informatique|Santé & bien-être,92,4.62
+google-kubernetes-engine,Getting Started with Google Kubernetes Engine,Google Cloud,https://www.coursera.org/learn/google-kubernetes-engine,en,Sciences humaines & arts,631,4.247
+google-machine-learning,How Google does Machine Learning,Google Cloud,https://www.coursera.org/learn/google-machine-learning,en,Data science & IA|Éducation & apprentissage,953,4.486
+grammar-punctuation,Grammar and Punctuation,"University of California, Irvine",https://www.coursera.org/learn/grammar-punctuation,en,Langues & communication,4417,4.753
+gte-sustainable-cities,Greening the Economy: Sustainable Cities,Lund University,https://www.coursera.org/learn/gte-sustainable-cities,en,Autres,596,4.596
+guitar,Guitar for Beginners,Berklee College of Music,https://www.coursera.org/learn/guitar,en,Sciences humaines & arts,528,4.729
+healing-with-the-arts,Healing with the Arts,University of Florida,https://www.coursera.org/learn/healing-with-the-arts,en,Sciences humaines & arts,225,4.716
+health-behavior-change,Health Behavior Change: From Evidence to Action,Yale University,https://www.coursera.org/learn/health-behavior-change,en,Santé & bien-être,27,4.926
+healthcarejobs,Career 911: Your Future Job in Medicine and Healthcare,Northwestern University,https://www.coursera.org/learn/healthcarejobs,en,Santé & bien-être,11,4.273
+high-stakes-leadership,High Stakes Leadership: Leading in Times of Crisis,University of Michigan,https://www.coursera.org/learn/high-stakes-leadership,en,Business & management,27,4.778
+horse-care,The Horse Course: Introduction to Basic Care and Management,University of Florida,https://www.coursera.org/learn/horse-care,en,Business & management,267,4.906
+hotel-distribution,The fundamentals of hotel distribution,ESSEC Business School,https://www.coursera.org/learn/hotel-distribution,en,Santé & bien-être,0,4.69
+how-things-work,How Things Work: An Introduction to Physics,University of Virginia,https://www.coursera.org/learn/how-things-work,en,Sciences & mathématiques,618,4.807
+html,Introduction to HTML5,University of Michigan,https://www.coursera.org/learn/html,en,Programmation & informatique,1226,3.987
+html-css-javascript-for-web-developers,"HTML, CSS, and Javascript for Web Developers",Johns Hopkins University,https://www.coursera.org/learn/html-css-javascript-for-web-developers,en,Programmation & informatique,3089,4.758
+human-language,Miracles of Human Language: An Introduction to Linguistics,Universiteit Leiden,https://www.coursera.org/learn/human-language,en,Langues & communication,481,4.665
+human-needs,The Arts and Science of Relationships: Understanding Human Needs,University of Toronto,https://www.coursera.org/learn/human-needs,en,Sciences & mathématiques|Sciences humaines & arts,283,4.431
+humanrights,Human Rights for Open Societies,Utrecht University,https://www.coursera.org/learn/humanrights,en,Autres,73,4.767
+ibm-customer-engagement-specialist,IBM Customer Engagement Specialist Professional Certificate,IBM,https://www.coursera.org/learn/ibm-customer-engagement-specialist,en,Autres,180,4.811
+ibm-penetration-testing-incident-response-forensics,"Penetration Testing, Incident Response and Forensics",IBM,https://www.coursera.org/learn/ibm-penetration-testing-incident-response-forensics,en,Autres,85,4.435
+iiot-google-cloud-platform,Industrial IoT on Google Cloud Platform,Google Cloud,https://www.coursera.org/learn/iiot-google-cloud-platform,en,Programmation & informatique,582,4.529
+immunologyfundamentalsimmunitybcells,Fundamentals of Immunology: Innate Immunity and B-Cell Function,Rice University,https://www.coursera.org/learn/immunologyfundamentalsimmunitybcells,en,Santé & bien-être,203,4.759
+indigenous-canada,Indigenous Canada,University of Alberta,https://www.coursera.org/learn/indigenous-canada,en,Sciences humaines & arts,1395,4.814
+industrial-biotech,Industrial Biotechnology,University of Manchester   ,https://www.coursera.org/learn/industrial-biotech,en,Autres,355,4.586
+information-security-data,Information Security: Context and Introduction,"Royal Holloway, University of London",https://www.coursera.org/learn/information-security-data,en,Programmation & informatique,343,4.662
+information-systems-audit,"Information Systems Auditing, Controls and Assurance",The Hong Kong University of Science and Technology,https://www.coursera.org/learn/information-systems-audit,en,Autres,225,4.698
+infrastructure-investing,Financing and Investing in Infrastructure,Università Bocconi,https://www.coursera.org/learn/infrastructure-investing,en,Autres,355,4.842
+initiating-planning,Engineering Project Management: Initiating and Planning,Rice University,https://www.coursera.org/learn/initiating-planning,en,Business & management,469,4.768
+innovation-management,Innovation Management,Erasmus University Rotterdam,https://www.coursera.org/learn/innovation-management,en,Business & management,315,4.635
+innovation-through-design,"Innovation Through Design: Think, Make, Break, Repeat",The University of Sydney,https://www.coursera.org/learn/innovation-through-design,en,Sciences humaines & arts,95,4.758
+instructional-design-foundations-applications,Instructional Design Foundations and Applications,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/instructional-design-foundations-applications,en,Sciences humaines & arts|Éducation & apprentissage,93,3.86
+intercultural,Intercultural Management,ESCP Business School,https://www.coursera.org/learn/intercultural,en,Business & management,63,4.444
+international-criminal-law,Introduction to International Criminal Law,Case Western Reserve University,https://www.coursera.org/learn/international-criminal-law,en,Sciences humaines & arts,598,4.834
+international-humanitarian-law,International Humanitarian Law in Theory and Practice,Universiteit Leiden,https://www.coursera.org/learn/international-humanitarian-law,en,Sciences humaines & arts,191,4.843
+international-law-in-action,International Law in Action: A Guide to the International Courts and Tribunals in The Hague,Universiteit Leiden,https://www.coursera.org/learn/international-law-in-action,en,Sciences humaines & arts,177,4.751
+international-law-in-action-2,International Law In Action: Investigating and Prosecuting International Crimes,Universiteit Leiden,https://www.coursera.org/learn/international-law-in-action-2,en,Sciences humaines & arts,0,4.69
+international-migrations,International migrations: a global issue,Sciences Po,https://www.coursera.org/learn/international-migrations,en,Autres,60,4.317
+international-organizations-management,International Organizations Management,University of Geneva,https://www.coursera.org/learn/international-organizations-management,en,Business & management,282,4.801
+international-relations-theory,Understanding International Relations Theory,National Research University Higher School of Economics,https://www.coursera.org/learn/international-relations-theory,en,Autres,106,4.594
+international-security-management,International Security Management,Erasmus University Rotterdam,https://www.coursera.org/learn/international-security-management,en,Programmation & informatique|Business & management,79,4.658
+international-taxation,Rethinking International Tax Law,Universiteit Leiden,https://www.coursera.org/learn/international-taxation,en,Sciences humaines & arts,212,4.854
+intro-accounting-data-analytics-visual,Introduction to Accounting Data Analytics and Visualization,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/intro-accounting-data-analytics-visual,en,Data science & IA|Business & management,43,4.884
+intro-business-analytics,Introduction to Business Analytics: Communicating with Data,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/intro-business-analytics,en,Data science & IA|Business & management,102,4.559
+intro-chemistry,Introduction to Chemistry:  Reactions and Ratios,Duke University,https://www.coursera.org/learn/intro-chemistry,en,Sciences & mathématiques,176,4.824
+intro-common-law,Introduction to English Common Law,University of London,https://www.coursera.org/learn/intro-common-law,en,Langues & communication|Sciences humaines & arts,255,4.839
+intro-data-science-programacion-estadistica-r,Introducción a Data Science: Programación Estadística con R,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/intro-data-science-programacion-estadistica-r,es,Data science & IA|Programmation & informatique|Sciences & mathématiques,2342,4.734
+intro-economic-theories,Introduction to Economic Theories,Erasmus University Rotterdam,https://www.coursera.org/learn/intro-economic-theories,en,Autres,44,4.136
+intro-programming,Code Yourself! An Introduction to Programming,The University of Edinburgh,https://www.coursera.org/learn/intro-programming,en,Programmation & informatique,666,4.8
+intro-self-driving-cars,Introduction to Self-Driving Cars,University of Toronto,https://www.coursera.org/learn/intro-self-driving-cars,en,Autres,331,4.65
+intro-sql,Introduction to Structured Query Language (SQL),University of Michigan,https://www.coursera.org/learn/intro-sql,en,Data science & IA|Langues & communication,708,4.737
+intro-to-healthcare,Introduction to Healthcare,Stanford University,https://www.coursera.org/learn/intro-to-healthcare,en,Santé & bien-être,3,4.0
+introancientegypt,Introduction to Ancient Egypt and Its Civilization,University of Pennsylvania,https://www.coursera.org/learn/introancientegypt,en,Autres,553,4.618
+introclassicalmusic,Introduction to Classical Music,Yale University,https://www.coursera.org/learn/introclassicalmusic,en,Sciences humaines & arts,782,4.91
+introcss,Introduction to CSS3,University of Michigan,https://www.coursera.org/learn/introcss,en,Autres,1489,4.793
+introduction-blockchain-technologies,Introduction to Blockchain Technologies,INSEAD,https://www.coursera.org/learn/introduction-blockchain-technologies,en,Autres,300,4.71
+introduction-clinical-data,Introduction to Clinical Data,Stanford University,https://www.coursera.org/learn/introduction-clinical-data,en,Data science & IA|Santé & bien-être,0,4.69
+introduction-cybersecurity-cyber-attacks,Introduction to Cybersecurity Tools & Cyber Attacks,IBM,https://www.coursera.org/learn/introduction-cybersecurity-cyber-attacks,en,Programmation & informatique,1193,4.274
+introduction-embedded-systems,Introduction to Embedded Systems Software and Development Environments,University of Colorado Boulder,https://www.coursera.org/learn/introduction-embedded-systems,en,Programmation & informatique,109,4.275
+introduction-g-suite,Introduction to G Suite,Google Cloud,https://www.coursera.org/learn/introduction-g-suite,en,Autres,343,4.615
+introduction-genomics,Introduction to Genomic Technologies,Johns Hopkins University,https://www.coursera.org/learn/introduction-genomics,en,Autres,473,4.476
+introduction-git-github,Introduction to Git and GitHub,Google,https://www.coursera.org/learn/introduction-git-github,en,Programmation & informatique,682,4.79
+introduction-intellectual-property,Introduction to Intellectual Property,University of Pennsylvania,https://www.coursera.org/learn/introduction-intellectual-property,en,Autres,81,4.753
+introduction-portfolio-construction-python,Introduction to Portfolio Construction and Analysis with Python,EDHEC Business School,https://www.coursera.org/learn/introduction-portfolio-construction-python,en,Programmation & informatique,195,4.769
+introduction-programming-unity,Introduction to C# Programming and Unity,University of Colorado System,https://www.coursera.org/learn/introduction-programming-unity,en,Programmation & informatique,391,4.678
+introduction-psych,Introduction to Psychology,University of Toronto,https://www.coursera.org/learn/introduction-psych,en,Santé & bien-être,1171,4.882
+introduction-psychology,Introduction to Psychology,Yale University,https://www.coursera.org/learn/introduction-psychology,en,Santé & bien-être,2972,4.853
+introduction-statistics-data-analysis-public-health,Introduction to Statistics & Data Analysis in Public Health,Imperial College London,https://www.coursera.org/learn/introduction-statistics-data-analysis-public-health,en,Data science & IA|Santé & bien-être,157,4.675
+introduction-tensorflow,"Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning",DeepLearning.AI,https://www.coursera.org/learn/introduction-tensorflow,en,Data science & IA|Sciences humaines & arts|Éducation & apprentissage,2536,4.653
+introduction-to-ai,Introduction to Artificial Intelligence (AI),IBM,https://www.coursera.org/learn/introduction-to-ai,en,Data science & IA|Sciences humaines & arts,1291,4.737
+introduction-to-calculus,Introduction to Calculus,The University of Sydney,https://www.coursera.org/learn/introduction-to-calculus,en,Sciences & mathématiques,549,4.878
+introduction-to-cloud,Introduction to Cloud Computing,IBM,https://www.coursera.org/learn/introduction-to-cloud,en,Programmation & informatique,83,4.819
+introduction-to-computer-programming,Introduction to Computer Programming,University of London,https://www.coursera.org/learn/introduction-to-computer-programming,en,Programmation & informatique,138,3.92
+introduction-to-computers-and-office-productivity-software,Introduction to Computers and Office Productivity Software,The Hong Kong University of Science and Technology,https://www.coursera.org/learn/introduction-to-computers-and-office-productivity-software,en,Programmation & informatique,35,4.6
+introduction-to-data-analytics,Introduction to Data Analytics,IBM,https://www.coursera.org/learn/introduction-to-data-analytics,en,Data science & IA,18,4.778
+introduction-to-software-product-management,Introduction to Software Product Management,University of Alberta,https://www.coursera.org/learn/introduction-to-software-product-management,en,Programmation & informatique|Business & management,1066,4.554
+introduction-trading-machine-learning-gcp,"Introduction to Trading, Machine Learning & GCP",New York Institute of Finance,https://www.coursera.org/learn/introduction-trading-machine-learning-gcp,en,Data science & IA|Éducation & apprentissage,138,3.464
+introtoux-principles-and-processes,Introduction to User Experience Principles and Processes,University of Michigan,https://www.coursera.org/learn/introtoux-principles-and-processes,en,Autres,191,4.759
+investment-management,Investment Management in an Evolving and Volatile World by HEC Paris and AXA Investment Managers,HEC Paris,https://www.coursera.org/learn/investment-management,en,Business & management,127,4.488
+it-security,IT Security: Defense against the digital dark arts,Google,https://www.coursera.org/learn/it-security,en,Programmation & informatique|Sciences humaines & arts,1421,4.773
+japanese-1,Japanese for beginners 1,Saint Petersburg State University,https://www.coursera.org/learn/japanese-1,en,Autres,36,3.611
+java-programming,Java Programming: Solving Problems with Software,Duke University,https://www.coursera.org/learn/java-programming,en,Programmation & informatique,1109,4.432
+journalism,English for Journalism,University of Pennsylvania,https://www.coursera.org/learn/journalism,en,Langues & communication,600,4.82
+kotlin-for-java-developers,Kotlin for Java Developers,JetBrains,https://www.coursera.org/learn/kotlin-for-java-developers,en,Programmation & informatique,321,4.558
+law-student,A Law Student's Toolkit,Yale University,https://www.coursera.org/learn/law-student,en,Sciences humaines & arts,290,4.679
+leadership-21st-century,Leadership in 21st Century Organizations,Copenhagen Business School,https://www.coursera.org/learn/leadership-21st-century,en,Business & management,236,4.746
+leading-for-equity-diversity-inclusion,"Leading for Equity, Diversity and Inclusion in Higher Education",University of Michigan,https://www.coursera.org/learn/leading-for-equity-diversity-inclusion,en,Éducation & apprentissage,38,4.711
+learn-chinese,Chinese for Beginners,Peking University,https://www.coursera.org/learn/learn-chinese,en,Langues & communication,3505,4.796
+learn-korean,First Step Korean,Yonsei University,https://www.coursera.org/learn/learn-korean,en,Langues & communication,5870,4.871
+learn-speak-korean1,Learn to Speak Korean 1,Yonsei University,https://www.coursera.org/learn/learn-speak-korean1,en,Langues & communication|Éducation & apprentissage,1190,4.897
+learn-to-program,Learn to Program: The Fundamentals,University of Toronto,https://www.coursera.org/learn/learn-to-program,en,Santé & bien-être|Éducation & apprentissage,1323,4.733
+learning-how-to-learn,Learning How to Learn: Powerful mental tools to help you master tough subjects,University of California San Diego,https://www.coursera.org/learn/learning-how-to-learn,en,Santé & bien-être|Éducation & apprentissage,11023,4.802
+legal-tech-startups,Legal Tech & Startups,IE Business School,https://www.coursera.org/learn/legal-tech-startups,en,Sciences humaines & arts,44,4.386
+legaltech,El Abogado del Futuro: Legaltech y la Transformación Digital del Derecho,Universidad Austral,https://www.coursera.org/learn/legaltech,es,Programmation & informatique,125,4.968
+linear-algebra-machine-learning,Mathematics for Machine Learning: Linear Algebra,Imperial College London,https://www.coursera.org/learn/linear-algebra-machine-learning,en,Data science & IA|Sciences & mathématiques|Éducation & apprentissage,1608,4.57
+love-social-justice,Love as a Force for Social Justice,Stanford University,https://www.coursera.org/learn/love-social-justice,en,Autres,73,4.712
+machine-learning,Machine Learning,Stanford University,https://www.coursera.org/learn/machine-learning,en,Data science & IA|Éducation & apprentissage,11472,4.743
+machine-learning-business-professionals,Machine Learning for Business Professionals,Google Cloud,https://www.coursera.org/learn/machine-learning-business-professionals,en,Data science & IA|Business & management|Éducation & apprentissage,868,4.574
+machine-learning-duke,Introduction to Machine Learning,Duke University,https://www.coursera.org/learn/machine-learning-duke,en,Data science & IA|Éducation & apprentissage,215,4.656
+machine-learning-projects,Structuring Machine Learning Projects,DeepLearning.AI,https://www.coursera.org/learn/machine-learning-projects,en,Data science & IA|Business & management|Éducation & apprentissage,4714,4.716
+machine-learning-with-python,Machine Learning with Python,IBM,https://www.coursera.org/learn/machine-learning-with-python,en,Data science & IA|Programmation & informatique|Éducation & apprentissage,1563,4.489
+mafash,Management of Fashion and Luxury Companies,Università Bocconi,https://www.coursera.org/learn/mafash,en,Business & management,948,4.711
+magic-middle-ages,Magic in the Middle Ages,Universitat de Barcelona,https://www.coursera.org/learn/magic-middle-ages,en,Autres,374,4.545
+making-architecture,Making Architecture,IE School of Architecture & Design,https://www.coursera.org/learn/making-architecture,en,Autres,232,4.823
+manage-health-covid-19,Mind Control: Managing Your Mental Health During COVID-19,University of Toronto,https://www.coursera.org/learn/manage-health-covid-19,en,Santé & bien-être,1487,4.818
+managing-as-a-coach,Managing as a Coach,"University of California, Davis",https://www.coursera.org/learn/managing-as-a-coach,en,Autres,281,4.733
+managing-human-resources,Preparing to Manage Human Resources,University of Minnesota,https://www.coursera.org/learn/managing-human-resources,en,Autres,1453,4.836
+marketing-analytics,Digital Marketing Analytics in Theory,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/marketing-analytics,en,Data science & IA|Programmation & informatique|Business & management,0,4.69
+marketing-digital,Marketing in a Digital World,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/marketing-digital,en,Programmation & informatique|Business & management,3754,4.729
+marketing-gerencial,Marketing Gerencial,Universidad de Chile,https://www.coursera.org/learn/marketing-gerencial,en,Business & management,739,4.727
+marketing-plan,Digital Media and Marketing Strategies,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/marketing-plan,en,Programmation & informatique|Business & management,0,4.69
+mastering-final-cut-pro,Mastering Final Cut Pro,LearnQuest,https://www.coursera.org/learn/mastering-final-cut-pro,en,Autres,37,4.459
+mathematical-thinking,Introduction to Mathematical Thinking,Stanford University,https://www.coursera.org/learn/mathematical-thinking,en,Sciences & mathématiques,439,4.793
+mathematics-and-python,Математика и Python для анализа данных,Moscow Institute of Physics and Technology,https://www.coursera.org/learn/mathematics-and-python,ru,Programmation & informatique,778,4.621
+matlab,Introduction to Programming with MATLAB,Vanderbilt University,https://www.coursera.org/learn/matlab,en,Programmation & informatique,3050,4.81
+mcmc-bayesian-statistics,Bayesian Statistics: Techniques and Models,"University of California, Santa Cruz",https://www.coursera.org/learn/mcmc-bayesian-statistics,en,Data science & IA,107,4.757
+medical-neuroscience,Medical Neuroscience,Duke University,https://www.coursera.org/learn/medical-neuroscience,en,Santé & bien-être|Sciences & mathématiques,527,4.903
+medical-research,Understanding Medical Research: Your Facebook Friend is Wrong,Yale University,https://www.coursera.org/learn/medical-research,en,Santé & bien-être,267,4.925
+memoir-reader-relationship,Memoir and Personal Essay: Managing Your Relationship with the Reader,Wesleyan University,https://www.coursera.org/learn/memoir-reader-relationship,en,Autres,58,4.259
+mental-health,The Social Context of Mental Health and Illness,University of Toronto,https://www.coursera.org/learn/mental-health,en,Santé & bien-être,83,4.614
+microbiome,Gut Check: Exploring Your Microbiome,University of Colorado Boulder,https://www.coursera.org/learn/microbiome,en,Autres,250,4.736
+microeconomics,Microeconomics Principles,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/microeconomics,en,Business & management,375,4.829
+mindfulness,De-Mystifying Mindfulness,Universiteit Leiden,https://www.coursera.org/learn/mindfulness,es,Santé & bien-être,0,4.69
+mindshift,Mindshift: Break Through Obstacles to Learning and Discover Your Hidden Potential,McMaster University,https://www.coursera.org/learn/mindshift,en,Santé & bien-être|Éducation & apprentissage,2681,4.849
+ml-foundations,Machine Learning Foundations: A Case Study Approach,University of Washington,https://www.coursera.org/learn/ml-foundations,en,Data science & IA|Éducation & apprentissage,2628,4.489
+model-thinking,Model Thinking,University of Michigan,https://www.coursera.org/learn/model-thinking,en,Autres,378,4.772
+modern-art-ideas,Modern Art & Ideas,The Museum of Modern Art,https://www.coursera.org/learn/modern-art-ideas,en,Sciences humaines & arts,1176,4.778
+modern-world,"The Modern World, Part One: Global History from 1760 to 1910",University of Virginia,https://www.coursera.org/learn/modern-world,en,Sciences humaines & arts,510,4.814
+modern-world-2,"The Modern World, Part Two: Global History since 1910",University of Virginia,https://www.coursera.org/learn/modern-world-2,en,Sciences humaines & arts,289,4.792
+money-banking,Economics of Money and Banking,Columbia University,https://www.coursera.org/learn/money-banking,en,Business & management,283,4.887
+moral-politics,Moral Foundations of Politics,Yale University,https://www.coursera.org/learn/moral-politics,en,Autres,695,4.871
+moralities,Moralities of Everyday Life,Yale University,https://www.coursera.org/learn/moralities,en,Autres,568,4.84
+motivate-people-teams,Inspiring and Motivating Individuals,University of Michigan,https://www.coursera.org/learn/motivate-people-teams,en,Autres,774,4.828
+multivariate-calculus-machine-learning,Mathematics for Machine Learning: Multivariate Calculus,Imperial College London,https://www.coursera.org/learn/multivariate-calculus-machine-learning,en,Data science & IA|Sciences & mathématiques|Éducation & apprentissage,689,4.642
+music-business-foundations,Music Business Foundations,Berklee College of Music,https://www.coursera.org/learn/music-business-foundations,en,Business & management|Sciences humaines & arts,457,4.86
+music-theory,Getting Started With Music Theory,Michigan State University,https://www.coursera.org/learn/music-theory,en,Sciences humaines & arts,181,4.26
+mythology,Greek and Roman Mythology,University of Pennsylvania,https://www.coursera.org/learn/mythology,en,Autres,437,4.776
+nand2tetris2,Build a Modern Computer from First Principles: Nand to Tetris Part II (project-centered course),Hebrew University of Jerusalem,https://www.coursera.org/learn/nand2tetris2,en,Programmation & informatique|Business & management|Sciences humaines & arts,93,4.957
+nanotechnology,Nanotechnology: A Maker’s Course,Duke University,https://www.coursera.org/learn/nanotechnology,en,Autres,446,4.839
+natural-language-processing-tensorflow,Natural Language Processing in TensorFlow,DeepLearning.AI,https://www.coursera.org/learn/natural-language-processing-tensorflow,en,Data science & IA|Langues & communication,674,4.254
+negociacion,Negociación exitosa: Estrategias y habilidades esenciales (en español),University of Michigan,https://www.coursera.org/learn/negociacion,es,Autres,710,4.817
+negotiation,Introduction to Negotiation: A Strategic Playbook for Becoming a Principled and Persuasive Negotiator,Yale University,https://www.coursera.org/learn/negotiation,en,Business & management,1024,4.889
+negotiation-skills,Successful Negotiation: Essential Strategies and Skills,University of Michigan,https://www.coursera.org/learn/negotiation-skills,en,Business & management,2830,4.805
+neural-networks-deep-learning,Neural Networks and Deep Learning,DeepLearning.AI,https://www.coursera.org/learn/neural-networks-deep-learning,en,Data science & IA|Programmation & informatique|Éducation & apprentissage,11311,4.775
+neurobiology,Understanding the Brain: The Neurobiology of Everyday Life,The University of Chicago,https://www.coursera.org/learn/neurobiology,en,Santé & bien-être|Sciences & mathématiques,502,4.896
+neuroeconomics,Introduction to Neuroeconomics: How the Brain Makes Decisions,National Research University Higher School of Economics,https://www.coursera.org/learn/neuroeconomics,en,Business & management|Santé & bien-être,279,4.613
+neuromarketing,An Introduction to Consumer Neuroscience & Neuromarketing,Copenhagen Business School,https://www.coursera.org/learn/neuromarketing,en,Business & management|Sciences & mathématiques,514,4.646
+neuroscience-neuroimaging,Fundamental Neuroscience for Neuroimaging,Johns Hopkins University,https://www.coursera.org/learn/neuroscience-neuroimaging,en,Santé & bien-être|Sciences & mathématiques,318,4.642
+nlp-sequence-models,Sequence Models,DeepLearning.AI,https://www.coursera.org/learn/nlp-sequence-models,en,Autres,2799,4.638
+norms,"Social Norms, Social Change I",Unicef,https://www.coursera.org/learn/norms,en,Autres,390,4.608
+nutricion-obesidad-sobrepeso,Nutrición y obesidad: control de sobrepeso,Universidad Nacional Autónoma de México,https://www.coursera.org/learn/nutricion-obesidad-sobrepeso,es,Autres,1518,4.789
+nutrition-pregnancy,Nutrition and Lifestyle in Pregnancy,Ludwig-Maximilians-Universität München (LMU),https://www.coursera.org/learn/nutrition-pregnancy,en,Santé & bien-être,464,4.763
+object-oriented-design,Object-Oriented Design,University of Alberta,https://www.coursera.org/learn/object-oriented-design,en,Sciences humaines & arts,280,4.546
+object-oriented-java,Object Oriented Programming in Java,University of California San Diego,https://www.coursera.org/learn/object-oriented-java,en,Programmation & informatique,1178,4.672
+oilandgas,Oil & Gas Industry Operations and Markets,Duke University,https://www.coursera.org/learn/oilandgas,en,Autres,1111,4.824
+open-source-tools-for-data-science,Tools for Data Science,IBM,https://www.coursera.org/learn/open-source-tools-for-data-science,en,Data science & IA|Sciences & mathématiques,2823,4.014
+oralcavity,The Oral Cavity: Portal to Health and Disease,University of Pennsylvania,https://www.coursera.org/learn/oralcavity,en,Santé & bien-être,92,4.924
+organizational-analysis,Organizational Analysis,Stanford University,https://www.coursera.org/learn/organizational-analysis,en,Autres,0,4.69
+organizational-behavior,International Leadership and Organizational Behavior,Università Bocconi,https://www.coursera.org/learn/organizational-behavior,en,Business & management,460,4.826
+os-power-user,Operating Systems and You: Becoming a Power User,Google,https://www.coursera.org/learn/os-power-user,en,Autres,2122,4.518
+painting,In the Studio: Postwar Abstract Painting,The Museum of Modern Art,https://www.coursera.org/learn/painting,en,Autres,458,4.921
+pap,Primeros Auxilios Psicológicos (PAP),Universitat Autònoma de Barcelona,https://www.coursera.org/learn/pap,en,Autres,2674,4.871
+pca-machine-learning,Mathematics for Machine Learning: PCA,Imperial College London,https://www.coursera.org/learn/pca-machine-learning,en,Data science & IA|Sciences & mathématiques|Éducation & apprentissage,519,3.451
+people-management,The Manager's Toolkit: A Practical Guide to Managing People at Work,"Birkbeck, University of London",https://www.coursera.org/learn/people-management,en,Autres,509,4.633
+perfect-tenses-modals,Perfect Tenses and Modals,"University of California, Irvine",https://www.coursera.org/learn/perfect-tenses-modals,en,Autres,722,4.812
+personal-branding,Introduction to Personal Branding,University of Virginia,https://www.coursera.org/learn/personal-branding,en,Autres,1961,4.446
+philosophy,Introduction to Philosophy,The University of Edinburgh,https://www.coursera.org/learn/philosophy,en,Sciences humaines & arts,1489,4.7
+philosophy-cognitive-sciences,Philosophy and the Sciences: Introduction to the Philosophy of Cognitive Sciences,The University of Edinburgh,https://www.coursera.org/learn/philosophy-cognitive-sciences,en,Sciences & mathématiques|Sciences humaines & arts,219,4.553
+photography,Seeing Through Photographs,The Museum of Modern Art,https://www.coursera.org/learn/photography,en,Autres,923,4.782
+physiology,Introductory Human Physiology,Duke University,https://www.coursera.org/learn/physiology,en,Autres,716,4.781
+plantknows,Understanding Plants - Part I: What a Plant Knows,Tel Aviv University,https://www.coursera.org/learn/plantknows,en,Sciences humaines & arts,339,4.826
+plato,Ancient Philosophy: Plato & His Predecessors,University of Pennsylvania,https://www.coursera.org/learn/plato,en,Sciences humaines & arts,76,4.053
+positive-psychiatry,Positive Psychiatry and Mental Health,The University of Sydney,https://www.coursera.org/learn/positive-psychiatry,en,Santé & bien-être,543,4.82
+positive-psychology,Positive Psychology,The University of North Carolina at Chapel Hill,https://www.coursera.org/learn/positive-psychology,en,Santé & bien-être,901,4.663
+positive-psychology-applications,Positive Psychology: Applications and Interventions,University of Pennsylvania,https://www.coursera.org/learn/positive-psychology-applications,en,Santé & bien-être,398,4.741
+positive-psychology-resilience,Positive Psychology: Resilience Skills,University of Pennsylvania,https://www.coursera.org/learn/positive-psychology-resilience,en,Santé & bien-être,492,4.886
+positive-psychology-visionary-science,Positive Psychology: Martin E. P. Seligman’s Visionary Science,University of Pennsylvania,https://www.coursera.org/learn/positive-psychology-visionary-science,pt,Santé & bien-être|Sciences & mathématiques|Sciences humaines & arts,1312,4.861
+powerpoint-presentations,Effective Business Presentations with Powerpoint,PwC,https://www.coursera.org/learn/powerpoint-presentations,en,Business & management,157,4.573
+practical-time-series-analysis,Practical Time Series Analysis,The State University of New York,https://www.coursera.org/learn/practical-time-series-analysis,en,Autres,309,4.46
+preparing-cloud-associate-cloud-engineer-exam,Preparing for the Google Cloud Associate Cloud Engineer Exam,Google Cloud,https://www.coursera.org/learn/preparing-cloud-associate-cloud-engineer-exam,en,Programmation & informatique,251,4.538
+preparing-cloud-professional-cloud-architect-exam,Preparing for the Google Cloud Professional Cloud Architect Exam,Google Cloud,https://www.coursera.org/learn/preparing-cloud-professional-cloud-architect-exam,en,Programmation & informatique,158,4.443
+principles-of-macroeconomics,The Power of Macroeconomics: Economic Principles in the Real World,"University of California, Irvine",https://www.coursera.org/learn/principles-of-macroeconomics,en,Business & management,501,4.617
+principles-of-microeconomics,The Power of Microeconomics: Economic Principles in the Real World,"University of California, Irvine",https://www.coursera.org/learn/principles-of-microeconomics,en,Business & management,270,4.63
+privacy-law-data-protection,Privacy Law and Data Protection,University of Pennsylvania,https://www.coursera.org/learn/privacy-law-data-protection,en,Data science & IA|Sciences humaines & arts,64,4.781
+private-equity,Private Equity and Venture Capital,Università Bocconi,https://www.coursera.org/learn/private-equity,en,Autres,1083,4.761
+probabilistic-graphical-models,Probabilistic Graphical Models 1: Representation,Stanford University,https://www.coursera.org/learn/probabilistic-graphical-models,en,Autres,0,4.69
+probabilistic-models-in-nlp,Natural Language Processing with Probabilistic Models,DeepLearning.AI,https://www.coursera.org/learn/probabilistic-models-in-nlp,en,Langues & communication,99,4.556
+probability-intro,Introduction to Probability and Data with R,Duke University,https://www.coursera.org/learn/probability-intro,en,Data science & IA,1002,4.604
+probability-statistics,Probability and Statistics: To p or not to p?,University of London,https://www.coursera.org/learn/probability-statistics,en,Data science & IA,336,4.67
+process-mining,Process Mining: Data science in Action,Eindhoven University of Technology,https://www.coursera.org/learn/process-mining,en,Data science & IA|Sciences & mathématiques,199,4.678
+producing-music,The Art of Music Production,Berklee College of Music,https://www.coursera.org/learn/producing-music,en,Sciences humaines & arts,430,4.828
+professional-emails-english,Write Professional Emails in English,Georgia Institute of Technology,https://www.coursera.org/learn/professional-emails-english,en,Langues & communication,3043,4.8
+progfun1,Functional Programming Principles in Scala,École Polytechnique Fédérale de Lausanne,https://www.coursera.org/learn/progfun1,en,Programmation & informatique,1395,4.719
+programming-fundamentals,Programming Fundamentals,Duke University,https://www.coursera.org/learn/programming-fundamentals,en,Programmation & informatique|Santé & bien-être,1230,4.641
+programming-languages,"Programming Languages, Part A",University of Washington,https://www.coursera.org/learn/programming-languages,en,Programmation & informatique|Langues & communication|Sciences humaines & arts,387,4.917
+project-execution,Project Execution,"University of California, Irvine",https://www.coursera.org/learn/project-execution,en,Business & management,18,3.722
+project-management,Project Launch,"University of California, Irvine",https://www.coursera.org/learn/project-management,en,Business & management,36,4.361
+project-planning,Initiating and Planning Projects,"University of California, Irvine",https://www.coursera.org/learn/project-planning,en,Business & management,2916,4.717
+project-planning-1,Project Planning,"University of California, Irvine",https://www.coursera.org/learn/project-planning-1,en,Business & management,20,4.35
+project-risk-management,Managing Project Risks and Changes,"University of California, Irvine",https://www.coursera.org/learn/project-risk-management,en,Business & management,807,4.773
+psychological-first-aid,Psychological First Aid,Johns Hopkins University,https://www.coursera.org/learn/psychological-first-aid,en,Autres,2870,4.84
+public-policy,Public Policy Challenges of the 21st Century,University of Virginia,https://www.coursera.org/learn/public-policy,en,Autres,270,4.563
+public-speaking,Introduction to Public Speaking,University of Washington,https://www.coursera.org/learn/public-speaking,en,Langues & communication,402,4.813
+python,Programming for Everybody (Getting Started with Python),University of Michigan,https://www.coursera.org/learn/python,en,Programmation & informatique|Sciences humaines & arts,14028,4.585
+python-basics,Python Basics,University of Michigan,https://www.coursera.org/learn/python-basics,en,Programmation & informatique,2240,4.795
+python-crash-course,Crash Course on Python,Google,https://www.coursera.org/learn/python-crash-course,en,Programmation & informatique,3145,4.726
+python-data,Python Data Structures,University of Michigan,https://www.coursera.org/learn/python-data,en,Data science & IA|Programmation & informatique,10702,4.853
+python-data-analysis,Introduction to Data Science in Python,University of Michigan,https://www.coursera.org/learn/python-data-analysis,en,Data science & IA|Programmation & informatique|Sciences & mathématiques,4710,4.239
+python-data-visualization,"Capstone: Retrieving, Processing, and Visualizing Data with Python",University of Michigan,https://www.coursera.org/learn/python-data-visualization,en,Data science & IA|Programmation & informatique,1284,4.505
+python-databases,Using Databases with Python,University of Michigan,https://www.coursera.org/learn/python-databases,en,Data science & IA|Programmation & informatique,2618,4.704
+python-for-applied-data-science-ai,Python for Data Science and AI,IBM,https://www.coursera.org/learn/python-for-applied-data-science-ai,en,Data science & IA|Programmation & informatique|Sciences & mathématiques,2828,4.291
+python-for-data-visualization,Data Visualization with Python,IBM,https://www.coursera.org/learn/python-for-data-visualization,en,Data science & IA|Programmation & informatique,1116,4.049
+python-functions-files-dictionaries,"Python Functions, Files, and Dictionaries",University of Michigan,https://www.coursera.org/learn/python-functions-files-dictionaries,en,Programmation & informatique,530,4.806
+python-machine-learning,Applied Machine Learning in Python,University of Michigan,https://www.coursera.org/learn/python-machine-learning,en,Data science & IA|Programmation & informatique|Éducation & apprentissage,1159,4.489
+python-network-data,Using Python to Access Web Data,University of Michigan,https://www.coursera.org/learn/python-network-data,en,Data science & IA|Programmation & informatique,6171,4.721
+python-operating-system,Using Python to Interact with the Operating System,Google,https://www.coursera.org/learn/python-operating-system,en,Programmation & informatique,503,4.549
+python-osnovy-programmirovaniya,Основы программирования на Python,National Research University Higher School of Economics,https://www.coursera.org/learn/python-osnovy-programmirovaniya,ru,Programmation & informatique,515,4.289
+python-plotting,"Applied Plotting, Charting & Data Representation in Python",University of Michigan,https://www.coursera.org/learn/python-plotting,en,Data science & IA|Programmation & informatique|Sciences humaines & arts,851,4.341
+python-programming-introduction,Python Programming: A Concise Introduction,Wesleyan University,https://www.coursera.org/learn/python-programming-introduction,en,Programmation & informatique,1149,4.663
+python-statistics-financial-analysis,Python and Statistics for Financial Analysis,The Hong Kong University of Science and Technology,https://www.coursera.org/learn/python-statistics-financial-analysis,en,Data science & IA|Programmation & informatique|Business & management,434,4.27
+quality-healthcare,Leading Healthcare Quality and Safety,The George Washington University,https://www.coursera.org/learn/quality-healthcare,en,Santé & bien-être,186,4.785
+quantitative-methods,Quantitative Methods,University of Amsterdam,https://www.coursera.org/learn/quantitative-methods,en,Autres,561,4.711
+quantum-computing-algorithms,The Introduction to Quantum Computing,Saint Petersburg State University,https://www.coursera.org/learn/quantum-computing-algorithms,en,Sciences & mathématiques,44,3.205
+r-programming,R Programming,Johns Hopkins University,https://www.coursera.org/learn/r-programming,en,Programmation & informatique,3850,4.245
+race-cultural-diversity-american-life,Race and Cultural Diversity in American Life and History,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/race-cultural-diversity-american-life,en,Sciences humaines & arts,98,4.51
+recruiting-hiring-onboarding-employees,"Recruiting, Hiring, and Onboarding Employees",University of Minnesota,https://www.coursera.org/learn/recruiting-hiring-onboarding-employees,en,Autres,192,3.844
+refugees-21st-century,Refugees in the 21st Century,University of London,https://www.coursera.org/learn/refugees-21st-century,en,Autres,60,4.817
+remote-team-management,How to Manage a Remote Team,GitLab,https://www.coursera.org/learn/remote-team-management,en,Autres,5,5.0
+removing-barriers-to-change,Removing Barriers to Change,University of Pennsylvania,https://www.coursera.org/learn/removing-barriers-to-change,en,Autres,8,5.0
+renewable-energy-entrepreneurship,Renewable Energy and Green Building Entrepreneurship,Duke University,https://www.coursera.org/learn/renewable-energy-entrepreneurship,en,Business & management,388,4.716
+reporting-extra-financier-strategie-rse,Reporting extra-financier et stratégie RSE,ESSEC Business School,https://www.coursera.org/learn/reporting-extra-financier-strategie-rse,fr,Autres,53,4.642
+research-methods,Understanding Research Methods,University of London,https://www.coursera.org/learn/research-methods,en,Autres,1307,4.579
+reussir-le-changement,Réussir le Changement,ESSEC Business School,https://www.coursera.org/learn/reussir-le-changement,fr,Autres,433,4.4
+revisao-sistematica,Revisão Sistemática e Meta-análise,Universidade Estadual de Campinas,https://www.coursera.org/learn/revisao-sistematica,pt,Autres,469,4.921
+role-of-advertising,Advertising and Society,Duke University,https://www.coursera.org/learn/role-of-advertising,en,Autres,148,4.804
+roman-architecture,Roman Architecture,Yale University,https://www.coursera.org/learn/roman-architecture,en,Autres,127,4.85
+sample-based-learning-methods,Sample-based Learning Methods,Alberta Machine Intelligence Institute,https://www.coursera.org/learn/sample-based-learning-methods,en,Éducation & apprentissage,149,4.45
+sas-programming-basics,Getting Started with SAS Programming,SAS,https://www.coursera.org/learn/sas-programming-basics,en,Programmation & informatique|Sciences humaines & arts,317,4.883
+schedule-projects,Budgeting and Scheduling Projects,"University of California, Irvine",https://www.coursera.org/learn/schedule-projects,en,Business & management,886,4.73
+schizophrenia,Schizophrenia,Wesleyan University,https://www.coursera.org/learn/schizophrenia,en,Autres,223,4.704
+science-exercise,Science of Exercise,University of Colorado Boulder,https://www.coursera.org/learn/science-exercise,en,Sciences & mathématiques,990,4.838
+sciwrite,Writing in the Sciences,Stanford University,https://www.coursera.org/learn/sciwrite,en,Langues & communication|Sciences & mathématiques,1278,4.921
+sdgbusiness,Driving business towards the Sustainable Development Goals,Erasmus University Rotterdam,https://www.coursera.org/learn/sdgbusiness,en,Business & management,97,4.907
+search-engine-optimization,Introduction to Search Engine Optimization,"University of California, Davis",https://www.coursera.org/learn/search-engine-optimization,en,Autres,1627,4.582
+security-safety-globalized-world,Security & Safety Challenges in a Globalized World,Universiteit Leiden,https://www.coursera.org/learn/security-safety-globalized-world,en,Programmation & informatique,0,4.69
+self-determination-theory,"Introduction to Self-Determination Theory: An approach to motivation, development and wellness",University of Rochester,https://www.coursera.org/learn/self-determination-theory,en,Autres,76,4.921
+seo-fundamentals,Search Engine Optimization Fundamentals,"University of California, Davis",https://www.coursera.org/learn/seo-fundamentals,en,Santé & bien-être,466,4.717
+sequence-models-in-nlp,Natural Language Processing with Sequence Models,DeepLearning.AI,https://www.coursera.org/learn/sequence-models-in-nlp,en,Langues & communication,62,3.968
+site-reliability-engineering-slos,Site Reliability Engineering: Measuring and Managing Reliability,Google Cloud,https://www.coursera.org/learn/site-reliability-engineering-slos,en,Autres,147,4.163
+six-sigma-organization-advanced,Six Sigma and the Organization (Advanced),University System of Georgia,https://www.coursera.org/learn/six-sigma-organization-advanced,en,Autres,403,4.71
+six-sigma-principles,Six Sigma Principles,University System of Georgia,https://www.coursera.org/learn/six-sigma-principles,en,Autres,972,4.528
+sleep,"Sleep: Neurobiology, Medicine, and Society",University of Michigan,https://www.coursera.org/learn/sleep,en,Santé & bien-être|Sciences & mathématiques,72,4.694
+smart-cities,Smart Cities – Management of Smart Urban Infrastructures,École Polytechnique Fédérale de Lausanne,https://www.coursera.org/learn/smart-cities,en,Business & management|Sciences humaines & arts,222,4.595
+social-economic-networks,Social and Economic Networks:  Models and Analysis,Stanford University,https://www.coursera.org/learn/social-economic-networks,en,Programmation & informatique,3,1.0
+social-impact,Social Impact Strategy: Tools for Entrepreneurs and Innovators,University of Pennsylvania,https://www.coursera.org/learn/social-impact,en,Business & management,228,4.855
+social-innovation,Becoming a changemaker: Introduction to Social Innovation,University of Cape Town,https://www.coursera.org/learn/social-innovation,en,Autres,58,4.241
+social-media-marketing-introduction,Introduction to Social Media Marketing,Facebook,https://www.coursera.org/learn/social-media-marketing-introduction,en,Business & management,48,4.812
+social-psychology,Social Psychology,Wesleyan University,https://www.coursera.org/learn/social-psychology,en,Santé & bien-être,1244,4.837
+social-work-practice-advocating-social-justice-and-change,Social Work Practice: Advocating Social Justice and Change,University of Michigan,https://www.coursera.org/learn/social-work-practice-advocating-social-justice-and-change,en,Autres,5,4.8
+software-processes-and-agile-practices,Software Processes and Agile Practices,University of Alberta,https://www.coursera.org/learn/software-processes-and-agile-practices,en,Programmation & informatique,654,4.671
+solar-energy-basics,Solar Energy Basics,The State University of New York,https://www.coursera.org/learn/solar-energy-basics,en,Autres,409,4.768
+songwriting-lyrics,Songwriting: Writing the Lyrics,Berklee College of Music,https://www.coursera.org/learn/songwriting-lyrics,en,Langues & communication,176,4.75
+spanish-in-healthcare-settings,Spanish for Successful Communication in Healthcare Settings,Rice University,https://www.coursera.org/learn/spanish-in-healthcare-settings,en,Santé & bien-être|Langues & communication,6,4.0
+spanish-vocabulary-meeting-people,Spanish Vocabulary: Meeting People,"University of California, Davis",https://www.coursera.org/learn/spanish-vocabulary-meeting-people,en,Langues & communication,475,4.516
+speak-english-professionally,"Speak English Professionally: In Person, Online & On the Phone",Georgia Institute of Technology,https://www.coursera.org/learn/speak-english-professionally,en,Langues & communication,2169,4.751
+spectroscopy,Introduction to Molecular Spectroscopy,University of Manchester   ,https://www.coursera.org/learn/spectroscopy,en,Autres,407,4.607
+sports-marketing,Sports Marketing,Northwestern University,https://www.coursera.org/learn/sports-marketing,en,Business & management,216,4.699
+sports-society,Sports and Society,Duke University,https://www.coursera.org/learn/sports-society,en,Autres,215,4.879
+sql-data-science,Databases and SQL for Data Science,IBM,https://www.coursera.org/learn/sql-data-science,en,Data science & IA|Sciences & mathématiques,1314,4.379
+sql-for-data-science,SQL for Data Science,"University of California, Davis",https://www.coursera.org/learn/sql-for-data-science,en,Data science & IA|Sciences & mathématiques,1832,4.492
+statistical-inferences,Improving your statistical inferences,Eindhoven University of Technology,https://www.coursera.org/learn/statistical-inferences,en,Data science & IA,195,4.887
+stem-cells,The Science of Stem Cells,American Museum of Natural History,https://www.coursera.org/learn/stem-cells,en,Sciences & mathématiques,313,4.732
+stochasticprocesses,Stochastic processes,National Research University Higher School of Economics,https://www.coursera.org/learn/stochasticprocesses,en,Autres,83,4.169
+strategic-business-management-microeconomics,Strategic Business Management - Microeconomics,"University of California, Irvine",https://www.coursera.org/learn/strategic-business-management-microeconomics,en,Business & management,28,4.75
+strategic-management,Strategic Management,Copenhagen Business School,https://www.coursera.org/learn/strategic-management,en,Business & management,745,4.787
+success,The Science of Success: What Researchers Know that You Should Know,University of Michigan,https://www.coursera.org/learn/success,en,Sciences & mathématiques,552,4.85
+summary-statistics,Summary Statistics in Public Health,Johns Hopkins University,https://www.coursera.org/learn/summary-statistics,en,Data science & IA|Santé & bien-être,231,4.792
+supply-chain-logistics,Supply Chain Logistics,Rutgers the State University of New Jersey,https://www.coursera.org/learn/supply-chain-logistics,en,Autres,1398,4.711
+supply-chain-principles,Supply Chain Principles,Georgia Institute of Technology,https://www.coursera.org/learn/supply-chain-principles,en,Autres,331,4.562
+sustainability,Introduction to Sustainability,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/sustainability,en,Autres,567,4.778
+sustainable-fashion,Sustainable Fashion,Copenhagen Business School,https://www.coursera.org/learn/sustainable-fashion,en,Autres,126,4.841
+sustainable-finance,Principles of Sustainable Finance,Erasmus University Rotterdam,https://www.coursera.org/learn/sustainable-finance,en,Business & management,48,4.833
+sustainable-tourism,Sustainable Tourism – promoting environmental public health,University of Copenhagen,https://www.coursera.org/learn/sustainable-tourism,en,Santé & bien-être,242,4.504
+system-administration-it-infrastructure-services,System Administration and IT Infrastructure Services,Google,https://www.coursera.org/learn/system-administration-it-infrastructure-services,en,Autres,1777,4.661
+systematic-review,Introduction to Systematic Review and Meta-Analysis,Johns Hopkins University,https://www.coursera.org/learn/systematic-review,en,Autres,565,4.773
+systems-engineering,Introduction to Systems Engineering,UNSW Sydney (The University of New South Wales),https://www.coursera.org/learn/systems-engineering,en,Autres,82,4.732
+systems-thinking,Systems Thinking In Public Health,Johns Hopkins University,https://www.coursera.org/learn/systems-thinking,en,Santé & bien-être,144,4.514
+teach-online,Learning to Teach Online,UNSW Sydney (The University of New South Wales),https://www.coursera.org/learn/teach-online,en,Éducation & apprentissage,922,4.786
+teachlanguageonline,Teach English Now! Teaching Language Online,Arizona State University,https://www.coursera.org/learn/teachlanguageonline,en,Langues & communication|Éducation & apprentissage,79,4.544
+teamwork-skills-effective-communication,Teamwork Skills: Communicating Effectively in Groups,University of Colorado Boulder,https://www.coursera.org/learn/teamwork-skills-effective-communication,en,Autres,597,4.772
+technical-support-fundamentals,Technical Support Fundamentals,Google,https://www.coursera.org/learn/technical-support-fundamentals,en,Programmation & informatique|Santé & bien-être,10859,4.773
+technology-of-music-production,The Technology of Music Production,Berklee College of Music,https://www.coursera.org/learn/technology-of-music-production,en,Sciences humaines & arts,234,4.85
+tensorflow-sequences-time-series-and-prediction,"Sequences, Time Series and Prediction",DeepLearning.AI,https://www.coursera.org/learn/tensorflow-sequences-time-series-and-prediction,en,Autres,496,4.458
+terrorism,Terrorism and Counterterrorism: Comparing Theory and Practice,Universiteit Leiden,https://www.coursera.org/learn/terrorism,en,Autres,595,4.753
+the-business-of-product-management-one,The Business of Product Management I,Advancing Women in Product,https://www.coursera.org/learn/the-business-of-product-management-one,en,Business & management,5,4.6
+the-cycle,The Cycle: Management of Successful Arts and Cultural Organizations,"University of Maryland, College Park",https://www.coursera.org/learn/the-cycle,en,Business & management|Sciences humaines & arts,108,4.861
+the-science-of-well-being,The Science of Well-Being,Yale University,https://www.coursera.org/learn/the-science-of-well-being,en,Santé & bien-être|Sciences & mathématiques,7494,4.933
+theropods-birds,Paleontology: Theropod Dinosaurs and the Origin of Birds,University of Alberta,https://www.coursera.org/learn/theropods-birds,en,Autres,320,4.906
+transformation-global-food-system,Transformation of the Global Food System,University of Copenhagen,https://www.coursera.org/learn/transformation-global-food-system,en,Santé & bien-être,71,4.831
+transmedia-storytelling,"Transmedia Storytelling: Narrative worlds, emerging technologies, and global audiences",UNSW Sydney (The University of New South Wales),https://www.coursera.org/learn/transmedia-storytelling,en,Autres,167,4.725
+tricky-american-english-pronunciation,Tricky American English Pronunciation,"University of California, Irvine",https://www.coursera.org/learn/tricky-american-english-pronunciation,en,Langues & communication,604,4.747
+troubles-spectre-autisme-diagnostic,Troubles du spectre de l'autisme : diagnostic,University of Geneva,https://www.coursera.org/learn/troubles-spectre-autisme-diagnostic,es,Autres,94,4.872
+troubleshooting-debugging-techniques,Troubleshooting and Debugging Techniques,Google,https://www.coursera.org/learn/troubleshooting-debugging-techniques,en,Autres,178,4.191
+trunk-anatomy,"Anatomy of the Chest, Abdomen, and Pelvis",Yale University,https://www.coursera.org/learn/trunk-anatomy,en,Santé & bien-être,228,4.803
+truthinourbones-osteoarchaeology-archaeology,Osteoarchaeology: The Truth in Our Bones,Universiteit Leiden,https://www.coursera.org/learn/truthinourbones-osteoarchaeology-archaeology,en,Autres,124,4.581
+typography,Introduction to Typography,California Institute of the Arts,https://www.coursera.org/learn/typography,en,Autres,805,4.761
+understanding-arguments,Think Again I: How to Understand Arguments,Duke University,https://www.coursera.org/learn/understanding-arguments,en,Autres,580,4.597
+understanding-financial-markets,Understanding Financial Markets,University of Geneva,https://www.coursera.org/learn/understanding-financial-markets,en,Business & management,850,4.709
+understanding-visualization-data,Understanding and Visualizing Data with Python,University of Michigan,https://www.coursera.org/learn/understanding-visualization-data,en,Data science & IA|Programmation & informatique,308,4.542
+unraveling-the-cycling-city,Unraveling the Cycling City,University of Amsterdam,https://www.coursera.org/learn/unraveling-the-cycling-city,en,Autres,0,4.69
+uol-machine-learning-for-all,Machine Learning for All,University of London,https://www.coursera.org/learn/uol-machine-learning-for-all,en,Data science & IA|Éducation & apprentissage,582,4.675
+upravleniya-proektami-agile-scrum,Agile и Scrum в работе над проектами и продуктами,E-Learning Development Fund,https://www.coursera.org/learn/upravleniya-proektami-agile-scrum,ru,Autres,44,4.727
+user-experience-design,Introduction to User Experience Design,Georgia Institute of Technology,https://www.coursera.org/learn/user-experience-design,en,Sciences humaines & arts,772,4.481
+uva-darden-agile-team-management,Managing an Agile Team,University of Virginia,https://www.coursera.org/learn/uva-darden-agile-team-management,en,Autres,191,4.665
+uva-darden-agile-testing,Hypothesis-Driven Development,University of Virginia,https://www.coursera.org/learn/uva-darden-agile-testing,en,Autres,105,4.495
+uva-darden-bcg-pricing-strategy-cost-economics,Cost and Economics in Pricing Strategy,BCG,https://www.coursera.org/learn/uva-darden-bcg-pricing-strategy-cost-economics,en,Business & management,116,4.81
+uva-darden-continous-delivery-devops,Continuous Delivery & DevOps,University of Virginia,https://www.coursera.org/learn/uva-darden-continous-delivery-devops,en,Autres,237,4.549
+uva-darden-design-thinking-innovation,Design Thinking for Innovation,University of Virginia,https://www.coursera.org/learn/uva-darden-design-thinking-innovation,en,Sciences humaines & arts,1801,4.667
+uva-darden-design-thinking-social-sector,Design Thinking for the Greater Good: Innovation in the Social Sector,University of Virginia,https://www.coursera.org/learn/uva-darden-design-thinking-social-sector,en,Sciences humaines & arts,84,4.583
+uva-darden-digital-product-management,Digital Product Management: Modern Fundamentals,University of Virginia,https://www.coursera.org/learn/uva-darden-digital-product-management,en,Programmation & informatique|Business & management|Santé & bien-être,734,4.726
+uva-darden-financial-accounting,Financial Accounting Fundamentals,University of Virginia,https://www.coursera.org/learn/uva-darden-financial-accounting,en,Business & management|Santé & bien-être,411,4.837
+uva-darden-foundations-business-strategy,Foundations of Business Strategy,University of Virginia,https://www.coursera.org/learn/uva-darden-foundations-business-strategy,en,Business & management,454,4.795
+uva-darden-getting-started-agile,Agile Meets Design Thinking,University of Virginia,https://www.coursera.org/learn/uva-darden-getting-started-agile,en,Sciences humaines & arts,635,4.751
+uva-darden-managerial-accounting,Managerial Accounting Fundamentals,University of Virginia,https://www.coursera.org/learn/uva-darden-managerial-accounting,en,Business & management|Santé & bien-être,77,4.87
+uva-darden-market-analytics,Marketing Analytics,University of Virginia,https://www.coursera.org/learn/uva-darden-market-analytics,en,Data science & IA|Business & management,1425,4.658
+uva-darden-project-management,Fundamentals of Project Planning and Management,University of Virginia,https://www.coursera.org/learn/uva-darden-project-management,en,Business & management|Santé & bien-être,1118,4.761
+ux-design-fundamentals,UX Design Fundamentals,California Institute of the Arts,https://www.coursera.org/learn/ux-design-fundamentals,en,Santé & bien-être|Sciences humaines & arts,249,4.767
+ux-ui-design-de-interface,UX / UI: Fundamentos para o design de interface,Universidade de São Paulo,https://www.coursera.org/learn/ux-ui-design-de-interface,es,Sciences humaines & arts,126,4.341
+verb-passives,Verb Tenses and Passives,"University of California, Irvine",https://www.coursera.org/learn/verb-passives,en,Autres,327,4.749
+version-control-with-git,Version Control with Git,Atlassian,https://www.coursera.org/learn/version-control-with-git,en,Programmation & informatique,463,4.747
+visual-elements-user-interface-design,Visual Elements of User Interface Design,California Institute of the Arts,https://www.coursera.org/learn/visual-elements-user-interface-design,en,Sciences humaines & arts,752,4.597
+vital-signs,Vital Signs: Understanding What the Body Is Telling Us,University of Pennsylvania,https://www.coursera.org/learn/vital-signs,en,Autres,957,4.828
+vlsi-cad-logic,VLSI CAD Part I: Logic,University of Illinois at Urbana-Champaign,https://www.coursera.org/learn/vlsi-cad-logic,en,Sciences humaines & arts,76,4.724
+web-development,Introduction to Web Development,"University of California, Davis",https://www.coursera.org/learn/web-development,en,Programmation & informatique,620,4.653
+weight-management-beyond-balancing-calories,Weight Management: Beyond Balancing Calories,Emory University,https://www.coursera.org/learn/weight-management-beyond-balancing-calories,en,Business & management,187,4.738
+wharton-accounting,Introduction to Financial Accounting,University of Pennsylvania,https://www.coursera.org/learn/wharton-accounting,en,Business & management,1453,4.755
+wharton-communication-skills,Improving Communication Skills,University of Pennsylvania,https://www.coursera.org/learn/wharton-communication-skills,en,Langues & communication,359,4.699
+wharton-contagious-viral-marketing,Viral Marketing and How to Craft Contagious Content,University of Pennsylvania,https://www.coursera.org/learn/wharton-contagious-viral-marketing,en,Business & management,1284,4.759
+wharton-cryptocurrency-blockchain-introduction-digital-currency,Cryptocurrency and Blockchain: An Introduction to Digital Currencies,University of Pennsylvania,https://www.coursera.org/learn/wharton-cryptocurrency-blockchain-introduction-digital-currency,en,Programmation & informatique,129,4.481
+wharton-customer-analytics,Customer Analytics,University of Pennsylvania,https://www.coursera.org/learn/wharton-customer-analytics,en,Data science & IA,2005,4.456
+wharton-entrepreneurship-opportunity,Entrepreneurship 1: Developing the Opportunity,University of Pennsylvania,https://www.coursera.org/learn/wharton-entrepreneurship-opportunity,en,Business & management,681,4.778
+wharton-finance,Introduction to Corporate Finance,University of Pennsylvania,https://www.coursera.org/learn/wharton-finance,en,Business & management,809,4.436
+wharton-financial-accounting,More Introduction to Financial Accounting,University of Pennsylvania,https://www.coursera.org/learn/wharton-financial-accounting,en,Business & management,95,4.811
+wharton-fintech-overview-payments-regulations,"FinTech: Foundations, Payments, and Regulations",University of Pennsylvania,https://www.coursera.org/learn/wharton-fintech-overview-payments-regulations,en,Autres,269,4.569
+wharton-introduction-spreadsheets-models,Introduction to Spreadsheets and Models,University of Pennsylvania,https://www.coursera.org/learn/wharton-introduction-spreadsheets-models,en,Autres,564,3.617
+wharton-launching-startup,Entrepreneurship 2: Launching your Start-Up,University of Pennsylvania,https://www.coursera.org/learn/wharton-launching-startup,en,Business & management|Sciences humaines & arts,226,4.779
+wharton-marketing,Introduction to Marketing,University of Pennsylvania,https://www.coursera.org/learn/wharton-marketing,en,Business & management,1844,4.746
+wharton-operations,Introduction to Operations Management,University of Pennsylvania,https://www.coursera.org/learn/wharton-operations,en,Business & management,466,4.298
+wharton-operations-analytics,Operations Analytics,University of Pennsylvania,https://www.coursera.org/learn/wharton-operations-analytics,en,Data science & IA,825,4.663
+wharton-people-analytics,People Analytics,University of Pennsylvania,https://www.coursera.org/learn/wharton-people-analytics,en,Data science & IA,890,4.513
+wharton-quantitative-modeling,Fundamentals of Quantitative Modeling,University of Pennsylvania,https://www.coursera.org/learn/wharton-quantitative-modeling,en,Santé & bien-être,1252,4.549
+wharton-success,Success,University of Pennsylvania,https://www.coursera.org/learn/wharton-success,en,Autres,267,4.903
+what-is-a-proof,Mathematical Thinking in Computer Science,University of California San Diego,https://www.coursera.org/learn/what-is-a-proof,en,Programmation & informatique|Sciences & mathématiques,351,4.251
+what-is-compliance,What is Compliance?,University of Pennsylvania,https://www.coursera.org/learn/what-is-compliance,en,Autres,119,4.798
+what-is-datascience,What is Data Science?,IBM,https://www.coursera.org/learn/what-is-datascience,en,Data science & IA|Sciences & mathématiques,7039,4.627
+what-is-social,What is Social?,Northwestern University,https://www.coursera.org/learn/what-is-social,en,Autres,881,4.588
+wind-energy,Wind Energy,Technical University of Denmark (DTU),https://www.coursera.org/learn/wind-energy,en,Autres,1242,4.718
+wine,Wine Tasting: Sensory Techniques for Wine Analysis,"University of California, Davis",https://www.coursera.org/learn/wine,en,Autres,104,4.49
+womens-health-human-rights,International Women's Health and Human Rights,Stanford University,https://www.coursera.org/learn/womens-health-human-rights,en,Santé & bien-être,242,4.884
+write-a-feature-length-screenplay-for-film-or-television,Write A Feature Length Screenplay For Film Or Television,Michigan State University,https://www.coursera.org/learn/write-a-feature-length-screenplay-for-film-or-television,en,Sciences humaines & arts,32,4.625
+write-your-first-novel,Write Your First Novel,Michigan State University,https://www.coursera.org/learn/write-your-first-novel,en,Autres,20,3.85
+writing-editing-words,Writing and Editing: Word Choice and Word Order,University of Michigan,https://www.coursera.org/learn/writing-editing-words,en,Langues & communication,105,4.743
+writing-for-business,Business Writing,University of Colorado Boulder,https://www.coursera.org/learn/writing-for-business,en,Business & management|Langues & communication,804,4.817

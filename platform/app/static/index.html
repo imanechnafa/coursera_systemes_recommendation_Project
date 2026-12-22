@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recommandations de cours — M2 SIE</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div><h1>Recommandations de cours en ligne</h1><div class="sub">Mini-projet M2 SIE — ENS Meknès · système de recommandation hybride</div></div>
+  <div class="right"><span id="who" class="small muted"></span><button id="logout" class="hidden">Se déconnecter</button></div>
+</header>
+<main>
+
+<!-- 1. Consentement éclairé (Loi 09-08) -->
+<section id="s-consent" class="card hidden">
+  <h2>Avant de commencer : vos données et votre consentement</h2>
+  <div class="consent">
+    <p><b>Qui traite vos données ?</b> Le binôme étudiant du mini-projet « Systèmes de recommandation pour l'éducation » (M2 SIE, ENS Meknès), sous la supervision de l'enseignant responsable du module.</p>
+    <p><b>Pourquoi ?</b> Uniquement pour évaluer, dans le cadre pédagogique du module, un système de recommandation de cours en ligne. Les résultats agrégés figureront dans le rapport et la soutenance.</p>
+    <p><b>Quelles données ?</b> Aucun nom, e-mail ni numéro d'étudiant n'est demandé. Vous recevez un <b>code pseudonyme aléatoire</b>. Nous enregistrons votre cohorte (TN ou TA), les thèmes que vous choisissez, les cours affichés, vos clics, temps de consultation, notes, complétions, auto-évaluations et avis de satisfaction, avec leur date.</p>
+    <p><b>Expérimentation :</b> les participants sont répartis au hasard entre deux versions de l'algorithme (test A/B) pour comparer leur qualité.</p>
+    <p><b>Durée de conservation :</b> jusqu'à la fin du module (soutenances des 26 et 27 décembre 2026). Ensuite, les données sont supprimées ou conservées uniquement sous forme agrégée et anonyme.</p>
+    <p><b>Vos droits (loi n° 09-08) :</b> accès, rectification, opposition et suppression. Depuis l'onglet « Mes données », vous pouvez à tout moment consulter votre historique, le <b>réinitialiser</b> ou <b>supprimer votre compte</b>. La participation est volontaire et n'a aucune incidence sur votre évaluation.</p>
+    <p class="muted small">Le traitement est déclaré dans un cadre pédagogique. Pour toute question, adressez-vous au binôme ou à l'enseignant responsable. Autorité de contrôle : CNDP (www.cndp.ma).</p>
+  </div>
+  <label class="row" style="margin-top:14px"><input type="checkbox" id="consent-ok"> J'ai lu ces informations et j'accepte de participer.</label>
+  <div class="row" style="margin-top:14px"><button class="primary" id="consent-next" disabled>Continuer</button>
+    <span class="muted small">Déjà inscrit ?</span><input type="text" id="login-code" placeholder="SIE-XXXX-XXXX" style="max-width:200px"><button id="login-btn">Se connecter</button></div>
+</section>
+
+<!-- 2. Onboarding anti-cold-start -->
+<section id="s-onboard" class="card hidden">
+  <h2>Votre profil (30 secondes)</h2>
+  <h3>Votre cohorte</h3>
+  <div class="chips" id="cohort"><span class="chip" data-v="TN">Temps Normal (TN)</span><span class="chip" data-v="TA">Temps Aménagé (TA)</span></div>
+  <h3>Choisissez 3 à 5 thèmes qui vous intéressent</h3>
+  <div class="chips" id="themes"></div>
+  <div class="row" style="margin-top:18px"><button class="primary" id="onboard-go" disabled>Voir mes recommandations</button><span id="onboard-msg" class="muted small"></span></div>
+</section>
+
+<!-- 3. Code à conserver -->
+<section id="s-code" class="card hidden">
+  <h2>Votre code personnel</h2>
+  <p>Notez-le : il remplace tout identifiant et permet de revenir sur la plateforme depuis un autre appareil.</p>
+  <div class="code" id="code"></div>
+  <div class="row" style="margin-top:16px"><button class="primary" id="code-ok">C'est noté</button></div>
+</section>
+
+<!-- 4. Application -->
+<section id="s-app" class="hidden">
+  <div class="tabs"><button data-tab="recs" class="on">Mes recommandations</button><button data-tab="cat">Explorer le catalogue</button><button data-tab="me">Mes données</button></div>
+
+  <div id="t-recs">
+    <div class="card row" style="justify-content:space-between">
+      <div><b>Sélectionnés pour vous</b><div class="muted small" id="strategy"></div></div>
+      <div class="row"><span class="small muted">Ces recommandations vous conviennent-elles ?</span><span class="stars" id="sat"></span><button id="refresh">Actualiser</button></div>
+    </div>
+    <div class="grid" id="recs"></div>
+    <p class="muted small" style="margin-top:12px">Ouvrez un cours, puis notez-le ou marquez-le « terminé » : vos retours améliorent les recommandations. « Pas pour moi » écarte un cours.</p>
+  </div>
+
+  <div id="t-cat" class="hidden">
+    <div class="card row"><input type="text" id="q" placeholder="Rechercher un cours ou une institution…" style="flex:1"><select id="qtheme" style="max-width:260px"><option value="">Tous les thèmes</option></select><button id="qgo">Rechercher</button></div>
+    <p class="muted small">Vous avez déjà suivi un de ces cours ? Notez-le : c'est une information précieuse pour l'algorithme.</p>
+    <div class="grid" id="catalog"></div>
+  </div>
+
+  <div id="t-me" class="hidden">
+    <div class="card">
+      <h2>Mes données</h2>
+      <p class="small">Code : <b id="me-code"></b> · Cohorte : <b id="me-cohort"></b> · Consentement : <span id="me-consent"></span></p>
+      <h3>Mes thèmes</h3><div class="chips" id="me-themes"></div>
+      <div class="row" style="margin-top:10px"><button id="save-themes">Enregistrer les thèmes</button></div>
+      <h3>Mon historique</h3><table><thead><tr><th>Cours</th><th>Actions enregistrées</th></tr></thead><tbody id="me-hist"></tbody></table>
+      <h3>Exercer mes droits (Loi 09-08)</h3>
+      <div class="row"><button class="danger" id="reset">Réinitialiser mon historique</button><button class="danger" id="delete">Supprimer mon compte et toutes mes données</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog id="quiz"><form method="dialog">
+  <h3 id="quiz-title"></h3><p id="quiz-text" class="small"></p>
+  <div class="stars" id="quiz-stars"></div><p class="muted small">1 = débutant · 5 = très à l'aise (auto-évaluation)</p>
+  <div class="row"><button value="cancel">Passer</button><button class="primary" id="quiz-ok" value="ok" disabled>Valider</button></div>
+</form></dialog>
+<div class="toast" id="toast"></div>
+<script src="/static/student.js"></script>
+</body>
+</html>

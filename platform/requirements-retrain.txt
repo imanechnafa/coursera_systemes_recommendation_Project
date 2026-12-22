@@ -1,0 +1,6 @@
+# Uniquement pour scripts/retrain_full.py (ré-entraînement complet hors ligne, ex. sur Colab)
+torch>=2.2
+scikit-learn>=1.4
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11

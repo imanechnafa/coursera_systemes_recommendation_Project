@@ -1,0 +1,22 @@
+{
+  "model_version": "hybrid-20261222-1351",
+  "alpha": 0.5,
+  "lambda_mmr": 0.7,
+  "n_cand": 50,
+  "k": 10,
+  "tau": 0.10000000149011612,
+  "protocol_eval": "global_cutoff",
+  "cutoff": "2020-08-15",
+  "final_refit": true,
+  "themes": [
+    "Data science & IA",
+    "Programmation & informatique",
+    "Business & management",
+    "Santé & bien-être",
+    "Langues & communication",
+    "Sciences & mathématiques",
+    "Sciences humaines & arts",
+    "Éducation & apprentissage"
+  ],
+  "synthetic_data": true
+}

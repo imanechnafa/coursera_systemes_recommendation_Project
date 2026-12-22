@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de bord administrateur — Recommandation M2 SIE</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+main{max-width:1400px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.kpi .v{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}.kpi .l{color:var(--muted);font-size:12.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.alert{background:#fdecea;border:1px solid #f3c2bd;color:var(--bad);border-radius:8px;padding:8px 12px;margin:4px 0}
+.okbox{background:#e8f5ee;border:1px solid #bfe3cd;color:var(--ok);border-radius:8px;padding:8px 12px}
+.banner{background:#fff4e0;border:1px solid #f0c27a;color:#7a4a00;border-radius:8px;padding:10px 14px;margin-bottom:14px}
+.tag{font-size:12px;border-radius:6px;padding:1px 7px;background:#eef3fa}.ch{height:260px}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Tableau de bord administrateur — temps réel</h1><div class="sub" id="stamp">—</div></div>
+  <div class="right">
+    <select id="source" style="width:auto"><option value="real">Étudiants réels (TN/TA)</option><option value="synthetic">Agents simulés</option><option value="all">Tout</option></select>
+    <label class="small"><input type="checkbox" id="auto" checked> Rafraîchir toutes les 5 s</label>
+  </div>
+</header>
+<main>
+<section id="login" class="card"><h2>Accès administrateur</h2><div class="row"><input type="text" id="tok" placeholder="Jeton administrateur" style="max-width:320px"><button class="primary" id="go">Entrer</button></div></section>
+<div id="dash" class="hidden">
+  <div id="banner"></div>
+  <div class="kpis" id="kpis"></div>
+  <div id="alerts" class="card"></div>
+
+  <div class="card"><h2>1. Qualité de classement — offline (Coursera, split temporel strict)</h2>
+    <p class="muted small">Résultats du notebook 09 : coupure globale, cible = premier cours noté ≥ 4 après la date de coupure. nDCG avec la formule du cours (2<sup>rel</sup>−1)/log<sub>2</sub>(i+1).</p>
+    <div id="dataset"></div>
+    <div id="offline"></div></div>
+
+  <div class="card"><h2>2. Qualité de classement — en ligne, par bras A/B</h2>
+    <p class="muted small">Bras A = baseline (Item-CF, popularité dans vos thèmes sinon) · Bras B = hybride Two-Tower + Item-CF + MMR. Un cours est pertinent s'il est noté ≥ 4, terminé ou consulté ≥ 30 s dans les 7 jours suivant l'exposition.</p>
+    <div id="online"></div></div>
+
+  <div class="two">
+    <div class="card"><h2>3. Expérimentation A/B (unité : utilisateur)</h2><div id="ab"></div>
+      <p class="muted small">Test t de Welch, p-value et d de Cohen (B − A). Avec 20 à 30 participants, seul un effet important serait détectable : interpréter avec prudence.</p></div>
+    <div class="card"><h2>4. Diversité, bulle de filtres et λ du MMR</h2>
+      <div class="row"><b>λ = <span id="lamv"></span></b><input type="range" id="lam" min="0" max="1" step="0.05" style="flex:1"><button class="primary" id="lamset">Appliquer</button></div>
+      <p class="muted small">λ = 1 : pertinence seule · λ → 0 : diversité maximale. S'applique immédiatement aux nouvelles listes du bras B.</p>
+      <div class="ch"><canvas id="c-lam"></canvas></div>
+      <p class="muted small">Courbe calculée en direct sur 300 utilisateurs de test offline (tour sans identifiant, comme pour un nouvel étudiant).</p></div>
+  </div>
+
+  <div class="card"><h2>5. Métriques métier éducatives (TN vs TA)</h2><div id="edu"></div>
+    <p class="muted small">Progression = auto-évaluation après − avant (échelle 1-5, déclarative). Piège du clic : un cours cliqué au moins 3 fois sans note, complétion ni consultation longue (la répétition peut traduire une difficulté plutôt qu'un intérêt).</p></div>
+
+  <div class="two">
+    <div class="card"><h2>6. Équité et exposition</h2><div id="fair-c"></div><h3>Exposition par langue</h3><div class="ch"><canvas id="c-lang"></canvas></div></div>
+    <div class="card"><h2>Exposition par thème vs catalogue</h2><div class="ch" style="height:360px"><canvas id="c-theme"></canvas></div></div>
+  </div>
+
+  <div class="two">
+    <div class="card"><h2>7. Monitoring opérationnel</h2><div id="ops"></div><div class="ch"><canvas id="c-ops"></canvas></div></div>
+    <div class="card"><h2>8. Dérive et cycle ETL / ré-entraînement</h2><div id="drift"></div>
+      <div class="row" style="margin:10px 0"><button class="primary" id="etl">Lancer l'ETL + ré-entraînement maintenant</button><a id="exp" class="small" href="#">Exporter les données pseudonymisées</a></div>
+      <div id="etlt"></div></div>
+  </div>
+</div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="/static/admin.js"></script>
+</body>
+</html>
