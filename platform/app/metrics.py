@@ -35,7 +35,7 @@ def _cohen_d(a, b):
 
 def compute(store, engine, source="real", k=10):
     src = ("real", "synthetic") if source == "all" else (source,)
-    ph = ",".join("?" * len(src))
+    ph = ",".join(["%s"] * len(src))
     users = {u["user_id"]: u for u in store.q(f"SELECT user_id, cohort, arm, themes, created_at FROM users WHERE source IN ({ph})", src)}
     events = store.q(f"SELECT user_id, course_idx, type, value, exposure_id, ts FROM interactions WHERE source IN ({ph}) ORDER BY ts", src)
     expos = store.q(f"SELECT exposure_id, user_id, arm, lam, items, latency_ms, ts, cached FROM exposures WHERE source IN ({ph}) ORDER BY ts", src)

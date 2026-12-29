@@ -8,6 +8,7 @@ Autres : inscription avec consentement (Loi 09-08), réinitialisation / suppress
 ETL / ré-entraînement, réglage de lambda, export pseudonymisé, santé du service.
 """
 import csv, hashlib, io, json, os, threading, time, zipfile
+from contextlib import asynccontextmanager
 from typing import List, Optional
 from fastapi import FastAPI, HTTPException, Header, Query, Request
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
@@ -21,15 +22,27 @@ from .etl import run_etl
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ART_DIR = os.environ.get("ARTIFACT_DIR", os.path.join(BASE, "..", "artifacts"))
-DB_PATH = os.environ.get("DB_PATH", os.path.join(BASE, "..", "data", "platform.db"))
-ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "change-me")
+DATABASE_URL = os.environ.get("DATABASE_URL")
+if not DATABASE_URL or not DATABASE_URL.startswith(("postgres://", "postgresql://")):
+    raise RuntimeError("DATABASE_URL doit contenir une URL PostgreSQL Neon.")
+ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN")
+if not ADMIN_TOKEN or ADMIN_TOKEN == "change-me":
+    raise RuntimeError("ADMIN_TOKEN doit être défini avec un secret administrateur non par défaut.")
 ETL_INTERVAL_MIN = float(os.environ.get("ETL_INTERVAL_MIN", "30"))
 CACHE_TTL = float(os.environ.get("CACHE_TTL_S", "300"))
 CONSENT_VERSION = "v1-2026-12"
 
-store = Store(DB_PATH)
+store = Store(DATABASE_URL)
 engine = Engine(ART_DIR)
-app = FastAPI(title="Recommandation éducative hybride — M2 SIE", version="1.0")
+
+
+@asynccontextmanager
+async def lifespan(_app):
+    yield
+    store.close()
+
+
+app = FastAPI(title="Recommandation éducative hybride — M2 SIE", version="1.0", lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=os.path.join(BASE, "static")), name="static")
 
 _cache, _hist_version, _cache_lock = {}, {}, threading.Lock()
@@ -103,6 +116,7 @@ def admin_page():
 
 @app.get("/health")
 def health():
+    store.check()
     return {"status": "ok", "model_version": engine.model_version, "courses": engine.n,
             "synthetic_artifacts": bool(engine.cfg.get("synthetic_data"))}
 
@@ -124,7 +138,7 @@ def register(r: Register, x_admin_token: Optional[str] = Header(None)):
         raise HTTPException(400, "Choisissez entre 3 et 5 thèmes")
     uid = store.create_user(r.cohort, th, CONSENT_VERSION, "?", r.source)
     arm = assign_arm(uid)
-    store.x("UPDATE users SET arm=? WHERE user_id=?", (arm, uid))
+    store.x("UPDATE users SET arm=%s WHERE user_id=%s", (arm, uid))
     return {"user_id": uid, "arm": arm, "cohort": r.cohort, "themes": th}
 
 

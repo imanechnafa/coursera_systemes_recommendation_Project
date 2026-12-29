@@ -17,8 +17,8 @@ scripts/09_src.py + scripts/build_notebook.py  génèrent le .ipynb à partir de
 platform/                                   plateforme déployable (FastAPI + front + tableau de bord admin)
   app/main.py        API REST : /recommend/{user_id}, /feedback, /admin/metrics, ETL, λ, export, droits 09-08
   app/engine.py      couche modèle : tour utilisateur NumPy, index FAISS HNSW, Item-CF, MMR, explications
-  app/store.py       entrepôt SQLite : interactions, expositions, journaux, feature store versionné, ETL
-  app/etl.py         ETL + ré-entraînement incrémental (co-occurrences, popularité, biais appris en ligne)
+  app/store.py       entrepôt PostgreSQL : interactions, expositions, journaux, feature store versionné, ETL
+  app/etl.py         ETL PostgreSQL + ré-entraînement incrémental (co-occurrences, popularité, biais appris en ligne)
   app/metrics.py     tous les indicateurs du tableau de bord (classement, A/B, diversité, éducatif, équité, dérive)
   app/static/        interface étudiant (index.html) et tableau de bord admin (admin.html)
   scripts/simulate_agents.py   agents simulés (données marquées « synthetic », rapportées séparément)
@@ -40,25 +40,22 @@ scripts/make_synthetic_coursera.py          faux dataset au format Kaggle (tests
 cd platform
 unzip /chemin/vers/platform_artifacts.zip -d artifacts/
 pip install -r requirements.txt
-ADMIN_TOKEN="un-secret-long" uvicorn app.main:app --port 8000
+export DATABASE_URL="postgresql://... (Neon, sslmode=require)"
+export ADMIN_TOKEN="un-secret-long"
+uvicorn app.main:app --port 8000
 ```
 - Interface étudiant : http://localhost:8000/ · Tableau de bord : http://localhost:8000/admin
 - Vérifier que le bandeau orange « artefacts SYNTHÉTIQUES » n'apparaît **pas** : sinon, ce sont les artefacts de test et non ceux de Coursera.
 
-### 3. Mettre en ligne (Hugging Face Spaces, gratuit, sans carte bancaire)
-1. Créer un compte sur huggingface.co, puis New Space > SDK **Docker** > Blank > Public.
-2. Envoyer le contenu du dossier `platform/` (artefacts compris) dans le dépôt du Space. Ajouter en tête du `README.md` du Space :
-   ```
-   ---
-   title: Reco M2 SIE
-   sdk: docker
-   app_port: 7860
-   ---
-   ```
-3. Settings > Variables and secrets : ajouter le secret `ADMIN_TOKEN`.
-4. L'adresse publique a la forme `https://<compte>-<space>.hf.space`.
+### 3. Mettre en ligne gratuitement avec Render et Neon
+1. Créer une base PostgreSQL Neon et copier son URL de connexion poolée (`postgresql://...`, SSL activé).
+2. Dans Render > service > **Environment**, ajouter `DATABASE_URL` avec cette URL et `ADMIN_TOKEN` avec un secret administrateur aléatoire. Ne pas enregistrer ces valeurs dans Git.
+3. Déployer. L'application crée idempotemment les tables PostgreSQL au démarrage. Vérifier `/health`, puis la page `/admin`.
+4. Pour reprendre une base SQLite locale, suivre [NEON_MIGRATION_GUIDE.md](./NEON_MIGRATION_GUIDE.md) et migrer vers une base Neon vide avant d'envoyer le trafic Render.
 
-**Persistance :** sur l'offre gratuite, le disque est effacé à chaque redémarrage du Space. Télécharger l'export depuis le tableau de bord (« Exporter les données pseudonymisées ») au moins une fois par jour, et **avant** toute modification du Space. Alternative : Render (Web Service Docker), avec les mêmes contraintes sur l'offre gratuite.
+Render Free a un système de fichiers éphémère, mais la base Neon conserve les données hors du service Render. L'application refuse de démarrer sans `DATABASE_URL` PostgreSQL ou sans `ADMIN_TOKEN` explicite.
+
+**Données Render Free déjà collectées :** elles ne sont récupérables que si le fichier SQLite correspondant existe encore ou si une sauvegarde a été faite. Le fichier `platform/data/platform.db` local n'est pas automatiquement celui du conteneur Render. L'export pseudonymisé du tableau de bord est une archive CSV, pas un fichier SQLite importable par le script de migration.
 
 ### 4. Collecte terrain (objectif : 20 à 30 étudiants, 150 à 250 interactions)
 - Diffuser le lien aux promotions TN et TA avec une consigne courte : « 10 minutes : créez votre profil, ouvrez 3 cours recommandés, notez-les, notez aussi des cours déjà suivis dans l'onglet Explorer ».

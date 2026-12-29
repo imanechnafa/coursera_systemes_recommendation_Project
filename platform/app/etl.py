@@ -1,6 +1,6 @@
 """Pipeline ETL et ré-entraînement incrémental (boucle de production du chapitre 5).
 
-Extract   : interactions réelles TN/TA de l'entrepôt SQLite (les données synthétiques sont exclues par défaut)
+Extract   : interactions réelles TN/TA de l'entrepôt PostgreSQL (les données synthétiques sont exclues par défaut)
 Transform : poids implicites (note, complétion, temps de consultation, clic plafonné, « pas pour moi »)
 Load      : feature store versionné (profil de chaque utilisateur, statistiques en ligne de chaque cours)
 Train     : 1) co-occurrences et popularité en ligne -> Item-CF actualisé ;
@@ -15,7 +15,7 @@ from .engine import user_signal
 
 def run_etl(store, engine, include_synthetic=False, steps=60, lr=0.5, l2=0.05):
     t0 = time.time()
-    _, run_id = store.x("INSERT INTO etl_runs(started_at,status) VALUES(?,?)", (t0, "running"))
+    _, run_id = store.x("INSERT INTO etl_runs(started_at,status) VALUES(%s,%s) RETURNING run_id", (t0, "running"))
     try:
         src = "('real','synthetic')" if include_synthetic else "('real')"
         events = store.q(f"SELECT user_id, course_idx, type, value, ts FROM interactions WHERE source IN {src} ORDER BY ts")
@@ -60,10 +60,10 @@ def run_etl(store, engine, include_synthetic=False, steps=60, lr=0.5, l2=0.05):
         details = {"users": len(by_user), "users_with_positive": len(pos_sets), "items_touched": int((counts > 0).sum()),
                    "loss_start": loss_hist[0] if loss_hist else None, "loss_end": loss_hist[-1] if loss_hist else None,
                    "include_synthetic": include_synthetic, "duration_s": round(time.time() - t0, 3)}
-        store.x("UPDATE etl_runs SET finished_at=?, status=?, n_interactions=?, model_version=?, details=? WHERE run_id=?",
+        store.x("UPDATE etl_runs SET finished_at=%s, status=%s, n_interactions=%s, model_version=%s, details=%s WHERE run_id=%s",
                 (time.time(), "success", len(events), engine.model_version, json.dumps(details), run_id))
         return {"run_id": run_id, "status": "success", "model_version": engine.model_version, **details}
     except Exception as exc:  # l'échec est journalisé et visible dans le tableau de bord
-        store.x("UPDATE etl_runs SET finished_at=?, status=?, details=? WHERE run_id=?",
+        store.x("UPDATE etl_runs SET finished_at=%s, status=%s, details=%s WHERE run_id=%s",
                 (time.time(), "failed", json.dumps({"error": repr(exc)}), run_id))
         raise
